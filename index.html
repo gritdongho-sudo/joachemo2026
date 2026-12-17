@@ -1,0 +1,881 @@
+<!DOCTYPE html>
+<html lang="ko">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>좋체모 2025-2026 활동 돌아보기</title>
+<meta name="claude:search" content="교육연구회 2025년과 2026년 활동 만족도 설문을 비교한 스크롤형 연구 보고서. 상단 목차가 스크롤 위치에 따라 색이 들어오고, 방사형, 원형, 와플, 기울기 선, 덤벨, 게이지, 히트맵, 버블 등 다양한 그래프로 문항 변화와 위원 의견을 보여줌. 연구회 최종보고서의 월별 워크숍 참가 인원과 활동 실적도 함께 정리. 핵심 지표 강조, 크게 보기, 마우스를 따라 움직이는 배경 모션이 있는 어두운 데이터 리포트. 연구회 활동 사진 띠와 흐르는 사진 갤러리 포함.">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Outfit:wght@500;700;800&display=swap" rel="stylesheet">
+<link href="https://cdn.jsdelivr.net/npm/pretendard@1.3.9/dist/web/static/pretendard.min.css" rel="stylesheet">
+<style>
+:root{color-scheme:dark;--bg:#0d1117;--panel:#161b22;--panel2:#1c2330;--line:#30363d;--ink:#e6edf3;--mute:#8b949e;--y25:#58a6ff;--y26:#c6f135;--hot:#ff7b72;--warm:#f0b44c;--vio:#a78bfa;--teal:#3fb9a0;--num:'Outfit',Pretendard,sans-serif}
+*{box-sizing:border-box;min-width:0}
+html{scroll-padding-top:84px;scroll-behavior:smooth}
+body{margin:0;background:var(--bg);color:var(--ink);font:16.5px/1.65 Pretendard,'Apple SD Gothic Neo','Noto Sans KR',sans-serif;overflow-x:clip;word-break:keep-all}
+.wrap{max-width:1180px;margin:0 auto;padding:0 20px}
+section{padding:100px 0 40px}
+h2{font-size:clamp(28px,4.2vw,44px);line-height:1.15;margin:6px 0 14px;letter-spacing:-.02em}
+h3{letter-spacing:-.01em}
+.lede{color:var(--mute);max-width:68ch;margin:0 0 34px;font-size:17px}
+.tag{display:inline-block;font-size:13px;font-weight:700;color:var(--y26);padding:4px 12px;border:1px solid rgba(198,241,53,.4);border-radius:999px;background:rgba(198,241,53,.06)}
+.card{background:var(--panel);border:1px solid var(--line);border-radius:16px;padding:24px;backdrop-filter:blur(6px)}
+.y25{color:var(--y25)}.y26{color:var(--y26)}.hot{color:var(--hot)}
+.n{font-family:var(--num);font-weight:700}
+.reveal{opacity:0;transform:translateY(28px);transition:opacity .8s ease,transform .8s ease}
+.reveal.shown{opacity:1;transform:none}
+.note{font-size:13px;color:var(--mute);margin-top:14px}
+.legend{display:flex;gap:18px;flex-wrap:wrap;font-size:14px;color:var(--mute);margin-bottom:18px}
+.legend i{display:inline-block;width:12px;height:12px;border-radius:50%;margin-right:6px;vertical-align:-1px}
+.sub{font-size:13px;color:var(--mute);margin:-2px 0 16px}
+.g2{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:16px}
+@media(max-width:900px){.g2{grid-template-columns:minmax(0,1fr)}}
+@property --ang{syntax:'<angle>';inherits:false;initial-value:0deg}
+.card,.kpi{position:relative;background:radial-gradient(420px circle at var(--mx,-999px) var(--my,-999px),rgba(198,241,53,.08),transparent 60%),var(--panel)}
+h2.reveal{clip-path:inset(0 100% 0 0);transition:clip-path 1.1s cubic-bezier(.7,0,.2,1),opacity .6s,transform .8s}
+h2.reveal{padding-bottom:.12em}h2.reveal.shown{clip-path:inset(0 0 0 0)}
+.stag>*{opacity:0}
+.stag.shown>*{animation:pop .75s cubic-bezier(.3,1.4,.5,1) both}
+@keyframes pop{from{opacity:0;transform:translateY(24px) scale(.92)}to{opacity:1;transform:none}}
+.bdg{display:inline-block;font-style:normal;font-size:11px;font-weight:800;padding:2px 9px;border-radius:999px;background:var(--y26);color:#0d1117;margin-left:6px;vertical-align:2px;white-space:nowrap;box-shadow:0 0 14px rgba(198,241,53,.45)}
+.bdg.w{background:var(--hot);box-shadow:0 0 14px rgba(255,123,114,.45)}
+.pulse{position:relative}
+.pulse::after{content:"";position:absolute;inset:-5px;border-radius:50%;border:2px solid currentColor;animation:ring 1.8s ease-out infinite;pointer-events:none}
+@keyframes ring{from{transform:scale(.7);opacity:1}to{transform:scale(1.9);opacity:0}}
+.shine{position:relative;overflow:hidden}
+.shine::after{content:"";position:absolute;inset:0;background:linear-gradient(100deg,transparent 30%,rgba(255,255,255,.55) 50%,transparent 70%);transform:translateX(-120%);animation:shine 3.2s ease-in-out 1.4s infinite}
+@keyframes shine{60%,100%{transform:translateX(120%)}}
+.glowb{border:1px solid transparent!important;background:linear-gradient(#161b22,#161b22) padding-box,conic-gradient(from var(--ang),#58a6ff,#c6f135,#a78bfa,#58a6ff) border-box!important;animation:spin 5s linear infinite}
+@keyframes spin{to{--ang:360deg}}
+.zbtn{position:absolute;top:14px;right:14px;z-index:3;min-width:44px;height:36px;padding:0 12px;border-radius:999px;border:1px solid var(--line);background:rgba(13,17,23,.8);color:var(--mute);font:600 12.5px Pretendard,sans-serif;cursor:pointer;transition:all .25s}
+.card:has(>.zbtn)>h3{padding-right:96px}
+@media(max-width:600px){.zbtn{height:32px;font-size:11.5px;top:10px;right:10px}.card:has(>.zbtn)>h3{padding-right:84px}}
+.zbtn:hover,.zbtn:focus-visible{color:#0d1117;background:var(--y26);border-color:var(--y26);outline:none;transform:scale(1.06)}
+#zov{position:fixed;inset:0;z-index:100;background:rgba(1,4,9,.78);backdrop-filter:blur(10px);display:none;align-items:center;justify-content:center;padding:24px}
+#zov.open{display:flex;animation:fade .3s ease}
+@keyframes fade{from{opacity:0}}
+#zbox{width:min(1160px,100%);max-height:calc(100vh - 48px);overflow:auto;border-radius:20px;animation:zin .45s cubic-bezier(.2,1.2,.4,1)}
+#zbox>.card{font-size:1.08em;padding:32px;border-color:rgba(198,241,53,.45);box-shadow:0 30px 100px rgba(0,0,0,.6)}
+@keyframes zin{from{transform:scale(.85);opacity:0}}
+#zclose{position:fixed;top:18px;right:18px;z-index:101;width:48px;height:48px;border-radius:50%;border:1px solid var(--line);background:#161b22;color:var(--ink);font-size:22px;cursor:pointer}
+#tip{position:fixed;z-index:120;pointer-events:none;background:#0b0f14;border:1px solid rgba(198,241,53,.5);color:var(--ink);font-size:13px;line-height:1.5;padding:8px 12px;border-radius:10px;white-space:pre-line;max-width:280px;opacity:0;transform:translateY(6px);transition:opacity .15s,transform .15s;box-shadow:0 10px 30px rgba(0,0,0,.5)}
+#tip.on{opacity:1;transform:none}
+body.focus .dim{opacity:.38;filter:saturate(.4);transition:opacity .4s,filter .4s}
+body.focus .dim:hover{opacity:1;filter:none}
+@media (prefers-reduced-motion:reduce){*,*::before,*::after{animation:none!important;transition:none!important}.reveal{opacity:1;transform:none}h2.reveal{clip-path:none}.stag>*{opacity:1}.mq{overflow-x:auto}.band .big,.band .lt,.band .cp{opacity:1;transform:none}}
+</style>
+</head>
+<body>
+
+<style>
+#aur{position:fixed;inset:-10%;z-index:-3;pointer-events:none;filter:blur(60px);opacity:.5;
+background:radial-gradient(40% 35% at 20% 25%,rgba(88,166,255,.35),transparent 70%),radial-gradient(35% 30% at 85% 70%,rgba(198,241,53,.18),transparent 70%);
+animation:aur 40s ease-in-out infinite alternate}
+@keyframes aur{to{transform:translate(4%,3%) scale(1.08)}}
+#waves{position:fixed;left:0;right:0;bottom:0;height:42vh;z-index:-2;pointer-events:none;overflow:hidden}
+#waves svg{position:absolute;bottom:0;left:0;width:200%;height:100%}
+#waves .w1{animation:wv 38s linear infinite;opacity:.55}
+#waves .w2{animation:wv 26s linear infinite reverse;opacity:.4;height:80%}
+#waves .w3{animation:wv 18s linear infinite;opacity:.3;height:60%}
+@keyframes wv{to{transform:translateX(-50%)}}
+#topw{position:fixed;left:0;right:0;top:0;height:30vh;z-index:-2;pointer-events:none;overflow:hidden;transform:scaleY(-1)}
+#topw svg{position:absolute;bottom:0;left:0;width:200%;height:100%;animation:wv 46s linear infinite;opacity:.35}
+#bgc{position:fixed;inset:0;z-index:-1;width:100%;height:100%;pointer-events:none}
+.orb{position:fixed;z-index:-2;border-radius:50%;filter:blur(90px);opacity:.16;pointer-events:none}
+.o1{width:520px;height:520px;background:var(--y25);top:-140px;left:-160px;animation:drift1 26s ease-in-out infinite alternate}
+.o2{width:460px;height:460px;background:var(--y26);bottom:-160px;right:-140px;opacity:.11;animation:drift2 32s ease-in-out infinite alternate}
+.o3{width:340px;height:340px;background:var(--vio);top:45%;left:40%;opacity:.08;animation:drift1 38s ease-in-out infinite alternate-reverse}
+@keyframes drift1{to{transform:translate(28vw,22vh) scale(1.2)}}
+@keyframes drift2{to{transform:translate(-30vw,-26vh) scale(1.15)}}
+</style>
+<div id="aur"></div><div id="topw"><svg class="t1" viewBox="0 0 2880 320" preserveAspectRatio="none"><defs><linearGradient id="gt1" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#1f3a5f" stop-opacity=".9"/><stop offset="1" stop-color="#0d1117" stop-opacity="0"/></linearGradient></defs><path fill="url(#gt1)" d="M0,160 C240,80 480,240 720,160 C960,80 1200,240 1440,160 C1680,80 1920,240 2160,160 C2400,80 2640,240 2880,160 L2880,320 L0,320Z"/></svg></div><div id="waves"><svg class="w1" viewBox="0 0 2880 320" preserveAspectRatio="none"><defs><linearGradient id="gw1" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#1f3a5f" stop-opacity=".9"/><stop offset="1" stop-color="#0d1117" stop-opacity="0"/></linearGradient></defs><path fill="url(#gw1)" d="M0,160 C240,80 480,240 720,160 C960,80 1200,240 1440,160 C1680,80 1920,240 2160,160 C2400,80 2640,240 2880,160 L2880,320 L0,320Z"/></svg><svg class="w2" viewBox="0 0 2880 320" preserveAspectRatio="none"><defs><linearGradient id="gw2" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#24476e" stop-opacity=".9"/><stop offset="1" stop-color="#0d1117" stop-opacity="0"/></linearGradient></defs><path fill="url(#gw2)" d="M0,200 C360,120 720,280 1080,200 C1260,160 1440,180 1440,200 C1800,120 2160,280 2520,200 C2700,160 2880,180 2880,200 L2880,320 L0,320Z"/></svg><svg class="w3" viewBox="0 0 2880 320" preserveAspectRatio="none"><defs><linearGradient id="gw3" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#2b5a3a" stop-opacity=".9"/><stop offset="1" stop-color="#0d1117" stop-opacity="0"/></linearGradient></defs><path fill="url(#gw3)" d="M0,220 C180,180 540,260 720,220 C900,180 1260,260 1440,220 C1620,180 1980,260 2160,220 C2340,180 2700,260 2880,220 L2880,320 L0,320Z"/></svg></div>
+<div id="orbs" style="position:fixed;inset:0;z-index:-2;pointer-events:none"><div class="orb o1"></div><div class="orb o2"></div><div class="orb o3"></div></div>
+<div id="tip" role="tooltip"></div>
+<div id="zov" aria-modal="true" role="dialog"><button id="zclose" aria-label="닫기">&times;</button><div id="zbox"></div></div>
+<canvas id="bgc" aria-hidden="true"></canvas>
+
+<style>
+#toc{position:sticky;top:0;z-index:50;background:rgba(13,17,23,.85);backdrop-filter:blur(12px);border-bottom:1px solid var(--line)}
+#toc nav{display:flex;gap:6px;overflow-x:auto;scrollbar-width:none;padding:10px 20px;max-width:1220px;margin:0 auto}
+#toc nav::-webkit-scrollbar{display:none}
+#toc a{flex:none;display:flex;align-items:center;gap:7px;padding:9px 14px;border-radius:999px;font-size:14px;font-weight:600;color:var(--mute);text-decoration:none;opacity:.4;filter:grayscale(1);border:1px solid transparent;transition:all .4s ease}
+#toc a b{font-family:var(--num);font-size:12px}
+#toc a.past{opacity:.85;filter:none;color:var(--ink)}
+#toc a.past b{color:var(--y26)}
+#toc a.on{opacity:1;filter:none;color:#0d1117;background:var(--y26);border-color:var(--y26);box-shadow:0 0 22px rgba(198,241,53,.45)}
+#toc a.on b{color:#0d1117}
+#toc a:focus-visible{outline:2px solid var(--y25);outline-offset:2px}
+#toc .in{display:flex;align-items:center;max-width:1220px;margin:0 auto}#toc nav{flex:1}
+#focusBtn{flex:none;margin-right:16px;height:38px;padding:0 14px;border-radius:999px;border:1px solid rgba(198,241,53,.5);background:rgba(198,241,53,.1);color:var(--y26);font:700 13px Pretendard,sans-serif;cursor:pointer}
+#focusBtn[aria-pressed=false]{color:var(--mute);border-color:var(--line);background:none}
+@media(max-width:600px){#focusBtn{font-size:12px;padding:0 10px;margin-right:10px}}
+#bar{height:3px;background:linear-gradient(90deg,var(--y25),var(--y26));width:0;transition:width .15s linear}
+</style>
+<header id="toc"><div class="in"><nav id="tocNav"></nav><button id="focusBtn" aria-pressed="true">핵심 강조 켜짐</button></div><div id="bar"></div></header>
+
+<style>
+.hero{padding-top:64px;padding-bottom:30px}
+.hgrid{display:grid;grid-template-columns:1.05fr 1fr;gap:30px;align-items:center}
+.hero .eyebrow{color:var(--mute);font-size:14px}
+.hero h1{font-size:clamp(38px,6.2vw,68px);line-height:1.06;letter-spacing:-.03em;margin:14px 0 18px}
+.hero h1 span,.hero h1 em{display:inline-block;animation:rise 1s cubic-bezier(.2,.8,.2,1) both}
+.hero h1 em{font-style:normal;background:linear-gradient(90deg,var(--y25),var(--y26),var(--teal),var(--y25));background-size:300% 100%;-webkit-background-clip:text;background-clip:text;color:transparent;animation:rise 1s .25s cubic-bezier(.2,.8,.2,1) both,shim 6s linear infinite}
+.hero h1 .s3{animation-delay:.45s}
+@keyframes rise{from{opacity:0;transform:translateY(60%) rotate(2deg);filter:blur(8px)}}
+@keyframes shim{to{background-position:300% 0}}
+.hero p{font-size:18px;color:var(--mute);max-width:46ch}
+.radar svg{width:100%;height:auto;display:block}
+.radar .poly{transition:all 1.4s cubic-bezier(.2,.8,.2,1);transform-origin:200px 200px;transform:scale(.2);opacity:0}
+.radar.shown .poly{transform:scale(1);opacity:1}
+.kpis{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:14px;margin-top:30px}
+.kpi{background:var(--panel);border:1px solid var(--line);border-radius:16px;padding:20px}
+.kpi .k{font-size:14px;color:var(--mute)}
+.kpi .v{font-family:var(--num);font-size:clamp(30px,3.6vw,42px);font-weight:800;line-height:1.1;margin:8px 0 4px}
+.kpi .s{font-size:13px;color:var(--mute)}
+.kpi .s b{font-family:var(--num)}
+@media(max-width:900px){.hgrid{grid-template-columns:minmax(0,1fr)}.kpis{grid-template-columns:repeat(2,minmax(0,1fr))}}
+</style>
+<div class="wrap hero" id="s-summary" data-sec>
+  <div class="hgrid">
+    <div>
+      <div class="eyebrow">2025.12 · 2026.12 연구위원 설문 65건 · 7점 척도</div>
+      <h1><span>배우는 모임에서</span><br><em>연구하는 모임</em><span class="s3">으로</span></h1>
+      <p>좋체모 2년 설문 비교 결과, 수업·전문성 문항은 최고점에 도달. 남은 과제는 위원 사이의 연결.</p>
+      <div class="legend" style="margin-top:22px"><span><i style="background:var(--y25)"></i>2025 (37명)</span><span><i style="background:var(--y26)"></i>2026 (28명)</span></div>
+    </div>
+    <div class="card radar reveal" id="radar"><div class="sub" style="margin:0 0 4px">11개 문항 방사형 비교 · 중심 5.5점, 바깥 7.0점</div></div>
+  </div>
+  <div class="kpis reveal stag" id="kpis"></div>
+</div>
+
+<style>
+.mq{padding:40px 0 10px;overflow:hidden;mask-image:linear-gradient(90deg,transparent,#000 8%,#000 92%,transparent);-webkit-mask-image:linear-gradient(90deg,transparent,#000 8%,#000 92%,transparent)}
+.mq .tr{display:flex;gap:14px;width:max-content;animation:mq 60s linear infinite}
+.mq:hover .tr{animation-play-state:paused}
+@keyframes mq{to{transform:translateX(-50%)}}
+.mq figure{margin:0;position:relative;height:210px;border-radius:16px;overflow:hidden;cursor:zoom-in;flex:none;border:1px solid var(--line);transition:transform .4s}
+.mq figure:hover{transform:translateY(-8px) scale(1.04)}
+.mq img,.mos img{height:100%;width:100%;object-fit:cover;display:block;transition:transform .8s}
+.mq figure:hover img,.mos figure:hover img{transform:scale(1.1)}
+figcaption{position:absolute;left:0;right:0;bottom:0;padding:22px 14px 10px;font-size:13px;font-weight:700;background:linear-gradient(transparent,rgba(1,4,9,.88))}
+.band{position:relative;height:min(62vh,560px);overflow:hidden;margin:60px 0 0;border-block:1px solid var(--line)}
+.band .bi{position:absolute;inset:-12% 0;will-change:transform}
+.band img{width:100%;height:100%;object-fit:cover;animation:kb 22s ease-in-out infinite alternate}
+@keyframes kb{from{transform:scale(1.04) translate(0,0)}to{transform:scale(1.2) translate(-3%,-2%)}}
+.band::before{content:"";position:absolute;inset:0;z-index:1;background:linear-gradient(90deg,rgba(13,17,23,.92) 0,rgba(13,17,23,.55) 45%,rgba(13,17,23,.15) 100%),linear-gradient(0deg,var(--bg),transparent 30%,transparent 75%,var(--bg))}
+.band .bt{position:relative;z-index:2;height:100%;display:flex;flex-direction:column;justify-content:center}
+.band .big{font-family:var(--num);font-weight:800;font-size:clamp(54px,10vw,120px);line-height:1;background:linear-gradient(90deg,var(--y26),var(--teal),var(--y25));-webkit-background-clip:text;background-clip:text;color:transparent;opacity:0;transform:translateX(-60px);transition:all 1.1s cubic-bezier(.2,.8,.2,1)}
+.band .lt{font-size:clamp(19px,2.6vw,28px);font-weight:800;max-width:24ch;margin-top:10px;opacity:0;transform:translateX(-40px);transition:all 1.1s .2s cubic-bezier(.2,.8,.2,1)}
+.band .cp{font-size:13px;color:var(--mute);margin-top:12px;opacity:0;transition:opacity 1s .5s}
+.band.shown .big,.band.shown .lt,.band.shown .cp{opacity:1;transform:none}
+.mos{display:grid;grid-template-columns:1fr 1fr 2fr;grid-template-rows:200px 200px;gap:12px;margin-top:16px}
+.mos figure{margin:0;position:relative;border-radius:16px;overflow:hidden;border:1px solid var(--line);cursor:zoom-in}
+.mos .p1{grid-row:1/3}.mos .p2{grid-row:1/3}
+@media(max-width:800px){.mos{grid-template-columns:1fr 1fr;grid-template-rows:220px 160px 160px}.mos .p1,.mos .p2{grid-row:auto}.mos .w{grid-column:1/-1}.mq figure{height:160px}.band{height:420px}}
+#zbox>img{display:block;max-width:100%;max-height:calc(100vh - 48px);margin:0 auto;border-radius:16px;box-shadow:0 30px 100px rgba(0,0,0,.7)}
+</style>
+<div class="mq" aria-label="2026 연구회 활동 사진"><div class="tr"><figure data-full="img/volley.jpg"><img src="img/volley.jpg" alt="실기 연수" loading="lazy"><figcaption>실기 연수</figcaption></figure><figure data-full="img/workshop.jpg"><img src="img/workshop.jpg" alt="정기모임 워크숍" loading="lazy"><figcaption>정기모임 워크숍</figcaption></figure><figure data-full="img/field.jpg"><img src="img/field.jpg" alt="연구위원 모임" loading="lazy"><figcaption>연구위원 모임</figcaption></figure><figure data-full="img/pickle.jpg"><img src="img/pickle.jpg" alt="실기 연수 (피클볼)" loading="lazy"><figcaption>실기 연수 (피클볼)</figcaption></figure><figure data-full="img/lecture.jpg"><img src="img/lecture.jpg" alt="월별 워크숍 연수" loading="lazy"><figcaption>월별 워크숍 연수</figcaption></figure><figure data-full="img/bibs.jpg"><img src="img/bibs.jpg" alt="실기 연수" loading="lazy"><figcaption>실기 연수</figcaption></figure><figure data-full="img/odyssey-group.jpg"><img src="img/odyssey-group.jpg" alt="큐레이팅 P.E ODYSSEY" loading="lazy"><figcaption>큐레이팅 P.E ODYSSEY</figcaption></figure><figure data-full="img/gym1.jpg"><img src="img/gym1.jpg" alt="실기 연수 현장" loading="lazy"><figcaption>실기 연수 현장</figcaption></figure><figure data-full="img/sam.jpg"><img src="img/sam.jpg" alt="삶과 연계 소모둠 수업 실천" loading="lazy"><figcaption>삶과 연계 소모둠 수업 실천</figcaption></figure><figure data-full="img/gym2.jpg"><img src="img/gym2.jpg" alt="실기 연수 현장" loading="lazy"><figcaption>실기 연수 현장</figcaption></figure><figure data-full="img/gala.jpg"><img src="img/gala.jpg" alt="2026 체육수업 갈라쇼" loading="lazy"><figcaption>2026 체육수업 갈라쇼</figcaption></figure><figure aria-hidden="true" data-full="img/volley.jpg"><img src="img/volley.jpg" alt="실기 연수" loading="lazy"><figcaption>실기 연수</figcaption></figure><figure aria-hidden="true" data-full="img/workshop.jpg"><img src="img/workshop.jpg" alt="정기모임 워크숍" loading="lazy"><figcaption>정기모임 워크숍</figcaption></figure><figure aria-hidden="true" data-full="img/field.jpg"><img src="img/field.jpg" alt="연구위원 모임" loading="lazy"><figcaption>연구위원 모임</figcaption></figure><figure aria-hidden="true" data-full="img/pickle.jpg"><img src="img/pickle.jpg" alt="실기 연수 (피클볼)" loading="lazy"><figcaption>실기 연수 (피클볼)</figcaption></figure><figure aria-hidden="true" data-full="img/lecture.jpg"><img src="img/lecture.jpg" alt="월별 워크숍 연수" loading="lazy"><figcaption>월별 워크숍 연수</figcaption></figure><figure aria-hidden="true" data-full="img/bibs.jpg"><img src="img/bibs.jpg" alt="실기 연수" loading="lazy"><figcaption>실기 연수</figcaption></figure><figure aria-hidden="true" data-full="img/odyssey-group.jpg"><img src="img/odyssey-group.jpg" alt="큐레이팅 P.E ODYSSEY" loading="lazy"><figcaption>큐레이팅 P.E ODYSSEY</figcaption></figure><figure aria-hidden="true" data-full="img/gym1.jpg"><img src="img/gym1.jpg" alt="실기 연수 현장" loading="lazy"><figcaption>실기 연수 현장</figcaption></figure><figure aria-hidden="true" data-full="img/sam.jpg"><img src="img/sam.jpg" alt="삶과 연계 소모둠 수업 실천" loading="lazy"><figcaption>삶과 연계 소모둠 수업 실천</figcaption></figure><figure aria-hidden="true" data-full="img/gym2.jpg"><img src="img/gym2.jpg" alt="실기 연수 현장" loading="lazy"><figcaption>실기 연수 현장</figcaption></figure><figure aria-hidden="true" data-full="img/gala.jpg"><img src="img/gala.jpg" alt="2026 체육수업 갈라쇼" loading="lazy"><figcaption>2026 체육수업 갈라쇼</figcaption></figure></div></div>
+
+<style>
+.org1{display:grid;grid-template-columns:1.1fr 1fr;gap:16px}
+.theme{font-size:clamp(20px,2.6vw,28px);font-weight:800;line-height:1.3;margin:6px 0 10px}
+.theme em{font-style:normal;color:var(--y26)}
+.steps{display:flex;gap:6px;flex-wrap:wrap;margin-top:14px}
+.steps span{flex:1 1 90px;text-align:center;font-size:12.5px;font-weight:700;padding:10px 6px;border-radius:10px;background:var(--panel2);border:1px solid var(--line);position:relative}
+.steps span b{display:block;font-family:var(--num);color:var(--y26);font-size:16px}
+.evk{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:10px}
+.evk div{background:var(--panel2);border-radius:12px;padding:14px;text-align:center}
+.evk b{display:block;font-family:var(--num);font-size:30px;font-weight:800;line-height:1.1}
+.evk span{font-size:12.5px;color:var(--mute)}
+#att{width:100%;display:block}
+#att .ar{stroke-dasharray:1400;stroke-dashoffset:1400;transition:stroke-dashoffset 2s ease}
+.shown #att .ar{stroke-dashoffset:0}
+#att .fillA{opacity:0;transition:opacity 1.2s 1s}.shown #att .fillA{opacity:1}
+.subs{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:12px}
+.subs div{background:var(--panel);border:1px solid var(--line);border-radius:14px;padding:16px;transition:transform .3s,border-color .3s}
+.subs div:hover{transform:translateY(-6px) rotate(-.5deg);border-color:var(--c)}
+.subs h4{margin:0 0 6px;font-size:16px;color:var(--c)}
+.subs p{margin:0;font-size:13.5px;color:var(--mute)}
+.chips{display:flex;flex-wrap:wrap;gap:8px}
+.chips span{font-size:13px;padding:7px 12px;border-radius:999px;background:var(--panel2);border:1px solid var(--line)}
+.chips span.ai{border-color:var(--vio);color:var(--vio)}
+.fun{display:grid;gap:8px}
+.fun div{margin:0 auto;border-radius:10px;padding:10px;text-align:center;font-weight:700;color:#0d1117;width:0;transition:width 1.1s cubic-bezier(.2,.8,.2,1)}
+.fun b{font-family:var(--num);font-size:20px}
+.link{margin-top:16px;display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:12px}
+.link div{border-radius:14px;padding:16px;background:linear-gradient(150deg,rgba(88,166,255,.12),rgba(198,241,53,.08));border:1px solid var(--line);font-size:14px;color:var(--mute)}
+.link strong{display:block;color:var(--ink);font-size:15.5px;margin-bottom:4px}
+@media(max-width:900px){.org1,.link{grid-template-columns:minmax(0,1fr)}.subs{grid-template-columns:repeat(2,minmax(0,1fr))}.evk{grid-template-columns:repeat(3,minmax(0,1fr))}}
+@media(max-width:520px){.subs{grid-template-columns:minmax(0,1fr)}.evk b{font-size:24px}}
+</style>
+<section id="s-org" data-sec><div class="wrap">
+  <div class="tag reveal">연구회 활동</div>
+  <h2 class="reveal">2026년, 연구회는 이렇게 움직였음</h2>
+  <p class="lede reveal">경기도좋은체육수업나눔교육연구회 2026 최종 연구보고서 기준. 설문 결과를 읽기 전에 1년의 활동을 수치로 먼저 정리.</p>
+  <div class="org1">
+    <div class="card reveal">
+      <div class="sub" style="margin:0">2026 연구주제</div>
+      <div class="theme">미래 역량 함양 체육수업 실현을 위한 <em>교육과정-수업-평가 통합 설계</em> 방안 탐구</div>
+      <div class="sub" style="margin:8px 0 0">연구 절차 5단계</div>
+      <div class="steps stag reveal"><span><b>1</b>기초 조사·교육과정 분석</span><span><b>2</b>깊이 있는 수업 설계</span><span><b>3</b>현장 적용</span><span><b>4</b>수업 분석·모형 개선</span><span><b>5</b>결과 정리·확산</span></div>
+    </div>
+    <div class="card reveal">
+      <div class="sub" style="margin:0 0 12px">대표 행사와 실적</div>
+      <div class="evk stag reveal">
+        <div><b class="y26" data-count="130" data-dec="0">0</b><span>갈라쇼 참가<br>2.21</span></div>
+        <div><b class="y26" data-count="127" data-dec="0">0</b><span>큐레이팅 참가<br>11.7</span></div>
+        <div><b class="y25" data-count="11" data-dec="0">0</b><span>대외 공개수업<br>5월·10월</span></div>
+        <div><b class="y25" data-count="8" data-dec="0">0</b><span>월별 워크숍<br>3월-10월</span></div>
+        <div><b style="color:var(--vio)" data-count="6" data-dec="0">0</b><span>연구 소모둠<br>월 1회 이상</span></div>
+        <div><b style="color:var(--teal)" data-count="30" data-dec="0">0</b><span>공모 직무연수<br>시간 (10회)</span></div>
+      </div>
+    </div>
+  </div>
+  <div class="mos reveal stag">
+    <figure class="p1" data-full="img/poster-gala.jpg"><img src="img/poster-gala.jpg" alt="체육수업 갈라쇼 포스터"><figcaption>2.21 갈라쇼 · 130명</figcaption></figure>
+    <figure class="p2" data-full="img/poster-odyssey.jpg"><img src="img/poster-odyssey.jpg" alt="체육수업 큐레이팅 포스터"><figcaption>11.7 큐레이팅 · 127명</figcaption></figure>
+    <figure class="w" data-full="img/gala.jpg"><img src="img/gala.jpg" alt="체육수업 갈라쇼 현장"><figcaption>체육수업 갈라쇼 현장</figcaption></figure>
+    <figure class="w" data-full="img/odyssey-group2.jpg"><img src="img/odyssey-group2.jpg" alt="큐레이팅 단체 사진"><figcaption>P.E ODYSSEY 참가 선생님들</figcaption></figure>
+  </div>
+  <div class="card reveal" style="margin-top:16px">
+    <h3 style="margin:0 0 4px;font-size:19px">월별 워크숍 참가 인원</h3>
+    <div class="sub">선 그래프 · 점에 마우스를 올리면 그 달의 주제 표시</div>
+    <svg id="att" height="300"></svg>
+    <p class="note">3월 40명에서 10월 28명으로 <b class="hot">30% 감소</b>. 설문 서술 응답에서 '참여·책무' 언급이 4%에서 33%로 늘어난 흐름과 같은 방향</p>
+  </div>
+  <div class="g2" style="margin-top:16px">
+    <div class="card reveal"><h3 style="margin:0 0 4px;font-size:19px">6개 연구 소모둠</h3><div class="sub">보고서에 기록된 주요 활동</div><div class="subs stag reveal" id="subs"></div></div>
+    <div class="card reveal">
+      <h3 style="margin:0 0 4px;font-size:19px">대외 공개수업 11회 주제</h3><div class="sub">보라색은 AI·데이터 활용 수업</div>
+      <div class="chips stag reveal" id="chips"></div>
+      <h3 style="margin:24px 0 4px;font-size:19px">공모 직무연수 수료 흐름</h3><div class="sub">퍼널 그래프 · 10회 30시간 실기·실습형</div>
+      <div class="fun" id="fun"></div>
+      <p class="note">참석 교사 중 경력 0-14년 교사 67.6%. 저경력 교사의 수업 성장 수요 확인</p>
+    </div>
+  </div>
+  <div class="link stag reveal">
+    <div><strong>보고서 결론 '연구하는 체육교사'</strong>설문 만족 이유 중 '연구 문화' 7% → 26%. 목표가 위원들의 체감으로 이어지는 중</div>
+    <div><strong>월보·카페·유튜브·인스타 운영 중</strong>설문의 '기록 축적' 요구(5% → 20%)를 새 채널보다 기존 채널 연결로 풀 수 있는 기반</div>
+    <div><strong>정기모임 토요일 07:00-11:00 유지</strong>시간대는 그대로인데 시간 만족 +0.50. 장소·운영 밀도 변화의 영향인지 위원 논의 필요</div>
+  </div>
+</div></section>
+
+<style>
+.prof{display:grid;grid-template-columns:.8fr 1.2fr 1.2fr;gap:16px}
+.prof h3{margin:0 0 4px;font-size:18px}
+.pies{display:flex;gap:18px;justify-content:space-around;margin-top:14px}
+.pie{text-align:center}
+.pie .c{width:118px;height:118px;border-radius:50%;margin:0 auto;position:relative;background:conic-gradient(var(--y25) 0 0,var(--panel2) 0);transition:--p 1s}
+.pie .c::after{content:"";position:absolute;inset:16px;border-radius:50%;background:#161b22}
+.pie .c span{position:absolute;inset:0;display:flex;flex-direction:column;align-items:center;justify-content:center;z-index:1;font-family:var(--num);font-weight:700;font-size:22px;line-height:1.1}
+.pie .c small{font-size:11px;color:var(--mute);font-family:Pretendard}
+.pie .y{font-size:13px;margin-top:8px}
+.cols{display:grid;grid-template-columns:repeat(5,minmax(0,1fr));gap:8px;align-items:end;height:190px;margin-top:20px;border-bottom:1px solid var(--line)}
+.cols .g{display:flex;gap:4px;align-items:flex-end;justify-content:center;height:100%}
+.cols .g div{width:42%;height:0;border-radius:6px 6px 2px 2px;position:relative;transition:height 1.1s cubic-bezier(.2,.8,.2,1)}
+.cols .g div span{position:absolute;top:-19px;left:50%;transform:translateX(-50%);font-family:var(--num);font-size:11.5px;font-weight:700;white-space:nowrap}
+.cl{display:grid;grid-template-columns:repeat(5,minmax(0,1fr));gap:8px;font-size:12px;color:var(--mute);text-align:center;margin-top:6px}
+.waf{display:grid;gap:14px;margin-top:14px}
+.waf .lab{font-size:13px;margin-bottom:6px}
+.waf .sq{display:flex;flex-wrap:wrap;gap:4px}
+.waf .sq i{width:15px;height:15px;border-radius:4px;opacity:0;transform:scale(.3);transition:all .4s ease}
+.shown .waf .sq i{opacity:1;transform:none}
+.keys{display:flex;flex-wrap:wrap;gap:6px 12px;font-size:12.5px;color:var(--mute);margin-top:12px}
+.keys i{display:inline-block;width:10px;height:10px;border-radius:3px;margin-right:5px}
+@media(max-width:980px){.prof{grid-template-columns:minmax(0,1fr)}}
+</style>
+<section id="s-profile" data-sec><div class="wrap">
+  <div class="tag reveal">응답자 구성</div>
+  <h2 class="reveal">응답자 37명 → 28명, 구성은 비슷</h2>
+  <p class="lede reveal">두 해 모두 중학교 교사 약 75%, 참여 1-3년차 위원이 절반 이상. 연구회의 중심은 새로 합류한 위원들.</p>
+  <div class="prof">
+    <div class="card reveal"><h3>학교급</h3><div class="sub">원형 그래프 · 중학교 비율</div><div class="pies" id="pies"></div><div class="keys"><span><i style="background:var(--y25)"></i>중학교</span><span><i style="background:var(--panel2);border:1px solid var(--line)"></i>고등학교</span></div></div>
+    <div class="card reveal"><h3>교직 경력</h3><div class="sub">막대 그래프 · 연도별 비율(%)</div><div class="cols" id="cols"></div><div class="cl" id="cl"></div><div class="keys"><span><i style="background:var(--y25)"></i>2025</span><span><i style="background:var(--y26)"></i>2026</span></div></div>
+    <div class="card reveal"><h3>연구회 참여 기간</h3><div class="sub">와플 그래프 · 네모 1개 = 위원 1명</div><div class="waf" id="waf"></div><div class="keys" id="wafk"></div></div>
+  </div>
+</div></section>
+
+<style>
+.dumb{display:grid;gap:4px}
+.dr{display:grid;grid-template-columns:150px minmax(0,1fr) 120px;align-items:center;gap:14px;padding:9px 8px;border-radius:10px;transition:background .3s}
+.dr:hover{background:var(--panel2)}
+.dr .nm{font-size:15px;font-weight:600}
+.dr .tr{position:relative;height:26px}
+.dr .tr::before{content:"";position:absolute;left:0;right:0;top:50%;height:1px;background:var(--line)}
+.dr .ln{position:absolute;top:50%;height:4px;margin-top:-2px;border-radius:2px;background:linear-gradient(90deg,var(--y25),var(--y26));transition:all 1s ease}
+.dr .dt{position:absolute;top:50%;width:16px;height:16px;margin:-8px 0 0 -8px;border-radius:50%;transition:left 1s cubic-bezier(.2,.8,.2,1)}
+.dr .d25{background:var(--y25)}.dr .d26{background:var(--y26);box-shadow:0 0 14px rgba(198,241,53,.6)}
+.dr .dl{text-align:right;font-size:13px;color:var(--mute)}
+.dr .dl b{font-family:var(--num);font-size:16px;margin-left:6px}
+.dr.key{background:linear-gradient(90deg,rgba(198,241,53,.13),transparent 70%);padding:14px 8px;margin:4px 0}
+.dr.key.w{background:linear-gradient(90deg,rgba(255,123,114,.14),transparent 70%)}
+.dr.key .nm{font-size:16.5px;color:var(--y26)}.dr.key.w .nm{color:var(--hot)}
+.dr.key .dt{width:22px;height:22px;margin:-11px 0 0 -11px}
+.dr.key .d26{color:var(--y26)}.dr.key.w .d26{background:var(--hot);color:var(--hot);box-shadow:0 0 14px rgba(255,123,114,.6)}
+.dr.key .ln{height:6px;margin-top:-3px}
+.dr.key .dl b{font-size:22px}
+.dr .nm .bdg{display:table;margin:4px 0 0}
+.axis{display:grid;grid-template-columns:150px minmax(0,1fr) 120px;gap:14px;padding:0 8px;font-family:var(--num);font-size:11px;color:var(--mute)}
+.axis div{display:flex;justify-content:space-between}
+#slope{width:100%;display:block}
+#slope .sl{stroke-dasharray:600;stroke-dashoffset:600;transition:stroke-dashoffset 1.6s ease}
+.shown #slope .sl{stroke-dashoffset:0}
+.ceil{display:grid;grid-template-columns:repeat(5,minmax(0,1fr));gap:10px;margin-top:16px}
+.ceil div{background:var(--panel2);border:1px solid rgba(198,241,53,.35);border-radius:12px;padding:14px;text-align:center;font-size:13.5px}
+.ceil b{display:block;font-family:var(--num);font-size:24px;color:var(--y26)}
+.scroll{overflow-x:auto}
+table{width:100%;border-collapse:collapse;font-size:14.5px;min-width:640px}
+th,td{padding:10px 10px;border-bottom:1px solid var(--line);text-align:right;white-space:nowrap}
+th{font-size:12.5px;color:var(--mute);font-weight:600}
+th:first-child,td:first-child{text-align:left}
+td{font-family:var(--num)}td:first-child{font-family:Pretendard;font-weight:600}
+tr:hover td{background:var(--panel2)}
+@media(max-width:700px){.dr,.axis{grid-template-columns:92px minmax(0,1fr) 54px;gap:8px}.dr .nm{font-size:13px}.dr .dl span{display:none}.ceil{grid-template-columns:repeat(2,minmax(0,1fr))}}
+</style>
+<section id="s-scores" data-sec><div class="wrap">
+  <div class="tag reveal">11개 문항 비교</div>
+  <h2 class="reveal">11개 문항 중 10개 상승</h2>
+  <p class="lede reveal">파란 점 2025, 초록 점 2026 평균(7점 만점, 5.0-7.0 구간 확대). 오른쪽은 2026 점수와 변화량. 2026 점수 순 정렬.</p>
+  <div class="card reveal">
+    <div class="legend"><span><i style="background:var(--y25)"></i>2025 (37명)</span><span><i style="background:var(--y26)"></i>2026 (28명)</span></div>
+    <div class="dumb" id="dumb"></div>
+    <div class="axis"><span></span><div><span>5.0</span><span>5.5</span><span>6.0</span><span>6.5</span><span>7.0</span></div><span></span></div>
+  </div>
+  <div class="g2" style="margin-top:16px">
+    <div class="card reveal" id="slopeCard"><h3 style="margin:0 0 4px;font-size:19px">문항별 변화 흐름</h3><div class="sub">기울기 선 그래프 · 초록 +0.25 이상, 빨강 하락, 회색 소폭 상승</div><svg id="slope" height="440"></svg></div>
+    <div class="card reveal"><h3 style="margin:0 0 4px;font-size:19px">2026년 6-7점 응답 100% 문항 5개</h3><div class="sub">모두 수업·전문성 영역. 더 올릴 대상보다 지켜야 할 강점</div><div class="ceil" id="ceil" style="grid-template-columns:repeat(2,minmax(0,1fr))"></div>
+      <div style="margin-top:22px"><div class="sub" style="margin-bottom:8px">문항 11개 모두 7점 응답자 비율</div><div id="all7"></div></div>
+    </div>
+  </div>
+  <div class="card reveal" style="margin-top:16px"><h3 style="margin:0 0 4px;font-size:19px">전체 수치표</h3><div class="sub">긍정 = 6점 + 7점 응답 비율</div><div class="scroll"><table id="tbl"></table></div></div>
+</div></section>
+
+<style>
+.rise{display:grid;grid-template-columns:1fr 1fr;gap:16px}
+.vs{display:flex;align-items:flex-end;gap:22px;margin:20px 0 6px}
+.col{flex:1;text-align:center}
+.col .bx{height:200px;display:flex;align-items:flex-end;justify-content:center}
+.col .bx div{width:62%;border-radius:10px 10px 4px 4px;height:0;transition:height 1.2s cubic-bezier(.2,.8,.2,1)}
+.col .val{font-family:var(--num);font-size:28px;font-weight:800;margin-top:8px}
+.col .cap{font-size:13px;color:var(--mute)}
+.qt{border-left:3px solid var(--y25);padding:4px 0 4px 16px;color:var(--ink);font-size:15.5px;margin:18px 0 0}
+.qt small{display:block;color:var(--mute);font-size:12.5px;margin-top:4px}
+.gauges{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:12px}
+.gauge{text-align:center}
+.gauge svg{width:100%;max-width:220px;height:auto}
+.gauge .arc{transition:stroke-dashoffset 1.4s cubic-bezier(.2,.8,.2,1)}
+.gauge .t{font-weight:700;font-size:15px}
+.gauge .c{font-size:12.5px;color:var(--mute)}
+.minis{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:12px;margin-top:16px}
+.mini{background:var(--panel2);border-radius:12px;padding:14px 16px}
+.mini .t{font-weight:700;font-size:14.5px}.mini .c{font-size:12.5px;color:var(--mute)}
+.mini .v{font-family:var(--num);font-size:26px;font-weight:800;color:var(--y26)}
+@media(max-width:900px){.rise{grid-template-columns:minmax(0,1fr)}.minis{grid-template-columns:minmax(0,1fr)}}
+</style>
+<div class="band reveal"><div class="bi"><img src="img/volley.jpg" alt="" loading="lazy"></div><div class="wrap bt"><div class="big">259명</div><div class="lt">8개월 동안 토요일 아침 워크숍에 모인 연인원</div><div class="cp">3월-10월 월별 워크숍 참가 인원 합계 · 최종보고서</div></div></div>
+<section id="s-rise" data-sec><div class="wrap">
+  <div class="tag reveal">상승 지점</div>
+  <h2 class="reveal">가장 크게 바뀐 문항: 모임 주기·시간</h2>
+  <p class="lede reveal">2025년 하위권에서 +0.50 상승, 11개 문항 중 최대 폭. 교직 5년 미만 위원의 변화가 특히 큼.</p>
+  <div class="rise">
+    <div class="card reveal">
+      <div class="tag" style="margin-bottom:10px">교직 경력 5년 미만 위원</div>
+      <h3 style="margin:0;font-size:20px">"모임 주기와 시간이 적절하다" 평균</h3>
+      <div class="vs">
+        <div class="col"><div class="bx"><div data-h="69" style="background:var(--y25)"></div></div><div class="val y25">4.83</div><div class="cap">2025 · 6명</div></div>
+        <div class="col"><div class="bx"><div class="shine" data-h="100" style="background:var(--y26);box-shadow:0 0 30px rgba(198,241,53,.4)"></div></div><div class="val y26">7.00</div><div class="cap">2026 · 4명</div></div>
+      </div>
+      <p class="qt">토요일 아침 7시가 좀 버겁게 느껴졌습니다 ... 너무 피곤해서 항상 몽롱한 상태로 모임에 참여한 것 같아 아쉬웠습니다<small>2025 서술 응답</small></p>
+    </div>
+    <div class="card reveal">
+      <h3 style="margin:0 0 4px;font-size:19px">6-7점 긍정 응답 비율</h3><div class="sub">반원 게이지 · 바깥 2026, 안쪽 2025</div>
+      <div class="gauges" id="gauges"></div>
+      <div class="minis stag reveal">
+        <div class="mini"><div class="v">+0.28</div><div class="t">정보·자료 유용성</div><div class="c">2026 최고점 6.93</div></div>
+        <div class="mini"><div class="v">+0.26</div><div class="t">새 교육방법 습득</div><div class="c">긍정 92% → 100%</div></div>
+        <div class="mini"><div class="v">8 → 0</div><div class="t">네트워킹 4점 응답</div><div class="c">낮은 점수 응답 사라짐</div></div>
+      </div>
+    </div>
+  </div>
+</div></section>
+
+<style>
+.dist{display:grid;gap:10px}
+.ds{display:grid;grid-template-columns:150px minmax(0,1fr);gap:14px;align-items:center}
+.ds .nm{font-size:14.5px;font-weight:600}
+.ds .pair{display:grid;gap:4px}
+.ds .row{display:flex;height:18px;border-radius:5px;overflow:hidden;background:var(--panel2);flex:1}
+.ds .row span{width:0;transition:width 1s ease;display:flex;align-items:center;justify-content:center;font-family:var(--num);font-size:10.5px;font-weight:700;color:#0d1117;overflow:hidden}
+.ds .yr{font-family:var(--num);font-size:11px;color:var(--mute);width:34px;flex:none;display:flex;align-items:center}
+.ds .lr{display:flex;gap:6px}
+.ds.weak .nm{color:var(--hot)}
+.ds.kk{background:linear-gradient(90deg,rgba(198,241,53,.1),transparent 70%);border-radius:10px;padding:10px 8px}
+.ds.weak{background:linear-gradient(90deg,rgba(255,123,114,.12),transparent 70%);border-radius:10px;padding:10px 8px}
+.ds.kk .nm{color:var(--y26)}.ds .row{transition:transform .3s}.ds:hover .row{transform:scaleY(1.25)}
+.heat table{min-width:720px}
+.heat td{text-align:center;font-weight:700;color:#0d1117;border:2px solid #161b22;padding:9px 6px}
+.heat td:first-child{color:var(--ink);text-align:left;background:none!important}
+.heat th{text-align:center}.heat th:first-child{text-align:left}
+.heat td{transition:transform .25s,box-shadow .25s;position:relative}
+.heat td:not(:first-child):hover{transform:scale(1.18);z-index:2;box-shadow:0 8px 24px rgba(0,0,0,.6)}
+.heat td.spot{outline:3px solid #fff;outline-offset:-3px;z-index:1;animation:hglow 2s ease-in-out infinite alternate}
+.heat td.spot sup{position:absolute;top:-9px;right:-7px;background:#fff;color:#0d1117;border-radius:50%;width:18px;height:18px;font-size:10.5px;display:flex;align-items:center;justify-content:center}
+body.focus .heat td.dc{filter:saturate(.35) brightness(.62)}
+@keyframes hglow{to{box-shadow:0 0 22px 4px rgba(255,255,255,.45)}}
+.hnotes{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:10px;margin-top:16px}
+.hnotes div{background:var(--panel2);border-radius:12px;padding:12px 14px;font-size:13.5px;color:var(--mute)}
+.hnotes b{display:inline-flex;width:22px;height:22px;border-radius:50%;background:#fff;color:#0d1117;align-items:center;justify-content:center;font-size:12px;margin-right:8px}
+.hnotes strong{color:var(--ink);font-family:var(--num)}
+@media(max-width:700px){.hnotes{grid-template-columns:minmax(0,1fr)}}
+.heat tr.grp td{background:none!important;color:var(--mute);font-size:12px;padding-top:14px;border:0}
+.gapg{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:14px;margin-top:16px}
+.gapg .card .v{font-family:var(--num);font-size:32px;font-weight:800;color:var(--hot);line-height:1.1}
+.gapg .card .t{font-weight:700;margin:6px 0 4px}
+.gapg .card .c{font-size:13.5px;color:var(--mute)}
+.scale{display:flex;align-items:center;gap:8px;font-size:12px;color:var(--mute);margin-top:10px}
+.scale i{display:block;width:160px;height:10px;border-radius:5px;background:linear-gradient(90deg,#ff7b72,#f0b44c,#c6f135)}
+@media(max-width:800px){.gapg{grid-template-columns:minmax(0,1fr)}.ds{grid-template-columns:minmax(0,1fr);gap:4px}}
+</style>
+<section id="s-gap" data-sec><div class="wrap">
+  <div class="tag reveal">남은 과제</div>
+  <h2 class="reveal">2년 연속 최하위: 회원 간 의사소통</h2>
+  <p class="lede reveal">수업·전문성 문항이 100%에 닿는 동안 관계 문항은 제자리. 의사소통 6-7점 비율 73% → 75%, 거의 변화 없음.</p>
+  <div class="card reveal">
+    <h3 style="margin:0 0 4px;font-size:19px">점수 분포</h3><div class="sub">100% 누적 막대 · 긍정 비율 낮은 순</div>
+    <div class="legend"><span><i style="background:var(--y26);border-radius:3px"></i>7점</span><span><i style="background:#8fb52a;border-radius:3px"></i>6점</span><span><i style="background:var(--warm);border-radius:3px"></i>5점</span><span><i style="background:var(--hot);border-radius:3px"></i>4점 이하</span></div>
+    <div class="dist" id="dist"></div>
+  </div>
+  <div class="card reveal heat" style="margin-top:16px">
+    <h3 style="margin:0 0 4px;font-size:19px">그룹별 점수 지도</h3><div class="sub">히트맵 · 붉을수록 낮은 점수. 괄호 안은 2025/2026 인원</div>
+    <div class="scroll"><table id="heat"></table></div>
+    <div class="scale">5.0<i></i>7.0</div>
+    <div class="hnotes"><div><b>A</b>교직 5년 미만 모임 시간 <strong>4.83 → 7.00</strong>. 표 전체에서 가장 극적인 개선</div><div><b>B</b>고등학교 의사소통 <strong>5.43</strong>. 2026 표 전체 최저</div><div><b>C</b>참여 7-10년 의사소통 <strong>5.33 → 5.60</strong>. 2년 연속 5점대</div><div><b>D</b>경력 16-20년 의사소통 <strong>5.14 → 7.00</strong>. 2026은 2명이라 참고용</div></div>
+  </div>
+  <div class="gapg reveal stag">
+    <div class="card"><div class="v">5.43</div><div class="t">고등학교 위원 의사소통 점수</div><div class="c">2026, 7명. 중학교 위원(6.43, 21명)보다 1점 낮음</div></div>
+    <div class="card"><div class="v">5.33 → 5.60</div><div class="t">참여 7-10년 위원 의사소통</div><div class="c">두 해 모두 참여기간 그룹 중 최저. 중견 위원의 소모둠 밖 연결 부족 신호</div></div>
+    <div class="card"><div class="v">-0.01</div><div class="t">유일한 하락 문항: 활동 체계성</div><div class="c">6.62 → 6.61. 서술 응답의 "수박 겉핥기" 지적과 같은 방향</div></div>
+  </div>
+  <p class="note reveal">하위 그룹은 2-8명 규모. 한두 명 응답에도 크게 움직이므로 방향 참고용.</p>
+</div></section>
+
+<style>
+.ret{display:grid;grid-template-columns:repeat(2,minmax(0,1fr)) 1.3fr;gap:16px}
+.donut{text-align:center}
+.donut svg{width:min(190px,100%);height:auto}
+.donut circle.arc{transition:stroke-dashoffset 1.4s cubic-bezier(.2,.8,.2,1)}
+.donut .cap{font-size:14px;color:var(--mute);margin-top:8px}
+.lol .r{display:grid;grid-template-columns:70px minmax(0,1fr);gap:12px;align-items:center;margin-bottom:16px}
+.lol .r .nm{font-size:14px;font-weight:600}
+.lol .r.k{background:linear-gradient(90deg,rgba(255,123,114,.14),transparent 80%);border-radius:10px;padding:8px 6px}
+.lol .r.k .nm{color:var(--hot)}
+.lol .tk{position:relative;height:30px}
+.lol .tk::before{content:"";position:absolute;left:0;right:0;top:50%;height:1px;background:var(--line)}
+.lol .st{position:absolute;height:2px;top:calc(50% - 1px);left:0;width:0;transition:width 1.1s ease}
+.lol .pt{position:absolute;top:50%;width:26px;height:26px;margin:-13px 0 0 -13px;border-radius:50%;display:flex;align-items:center;justify-content:center;font-family:var(--num);font-size:9.5px;font-weight:800;color:#0d1117;left:0;transition:left 1.1s cubic-bezier(.2,.8,.2,1)}
+.bul .r{margin-bottom:14px}
+.bul .lb{display:flex;justify-content:space-between;font-size:13.5px;margin-bottom:4px}
+.bul .lb b{font-family:var(--num)}
+.bul .tr{height:12px;border-radius:6px;background:var(--panel2);overflow:hidden}
+.bul .tr i{display:block;height:100%;width:0;border-radius:6px;transition:width 1.1s ease}
+.side ul{margin:0;padding-left:18px;color:var(--mute);font-size:15px}
+.side li{margin-bottom:8px}.side li b{color:var(--ink)}
+@media(max-width:900px){.ret{grid-template-columns:repeat(2,minmax(0,1fr))}.ret .side{grid-column:1/-1}}
+</style>
+<section id="s-retention" data-sec><div class="wrap">
+  <div class="tag reveal">지속 참여</div>
+  <h2 class="reveal">지속 참여 의향 79%, 약정 기간이 2년으로 늘어난 결과</h2>
+  <p class="lede reveal">2025년은 '내년 참여', 2026년은 '2027-2028년 2년 참여'를 질문. 질문의 무게가 달라 단순 비교보다 '누가 망설이는지'가 핵심.</p>
+  <div class="ret">
+    <div class="card donut reveal" id="dn25"></div>
+    <div class="card donut reveal" id="dn26"></div>
+    <div class="card side reveal">
+      <h3 style="margin:0 0 10px;font-size:18px">핵심 포인트</h3>
+      <ul>
+        <li>쉬어가겠다는 위원의 평균 만족도도 <b>6.44</b>(2026). 불만보다 <b>시간과 부담</b>이 원인일 가능성</li>
+        <li>참여 1-3년차 지속 의향 <b>86% → 71%</b>. 가장 크게 내려간 그룹</li>
+        <li>같은 해 서술 응답에 "신입 연구위원을 더 잘 챙길 시스템" 요청 등장</li>
+      </ul>
+    </div>
+  </div>
+  <div class="g2" style="margin-top:16px">
+    <div class="card reveal lol"><h3 style="margin:0 0 4px;font-size:19px">참여 기간별 지속 의향</h3><div class="sub">점 그래프 · 원 안 숫자 = 지속 의향(%)</div><div class="legend"><span><i style="background:var(--y25)"></i>2025</span><span><i style="background:var(--y26)"></i>2026</span></div><div id="lol"></div></div>
+    <div class="card reveal bul"><h3 style="margin:0 0 4px;font-size:19px">계속 참여 vs 쉬어감, 평균 만족도</h3><div class="sub">11개 문항 평균 · 막대 시작점 5.0</div><div id="bul"></div><p class="note">두 해 모두 쉬어가는 위원도 6점대 중반. 만족도 차이는 0.1-0.3점 수준</p></div>
+  </div>
+</div></section>
+
+<style>
+.bfr{display:grid;grid-template-columns:minmax(0,1fr) 112px minmax(0,1fr);align-items:center;gap:8px;margin-bottom:9px}
+.bfr .l,.bfr .r{display:flex;align-items:center;gap:6px;font-family:var(--num);font-size:12px;color:var(--mute)}
+.bfr .l{justify-content:flex-end}
+.bfr .l i,.bfr .r i{display:block;height:16px;border-radius:4px;width:0;transition:width 1s ease}
+.bfr .l i{background:var(--y25)}.bfr .r i{background:var(--y26)}
+.bfr .m{text-align:center;font-size:13px;font-weight:700}
+.bfr.hl .m{color:var(--y26)}.bfr.hw .m{color:var(--hot)}.bfr.hw .r i{background:var(--hot)}
+.bfr.hl,.bfr.hw{background:linear-gradient(90deg,transparent,rgba(198,241,53,.1),transparent);border-radius:10px;padding:8px 0;margin:6px 0 12px}
+.bfr.hw{background:linear-gradient(90deg,transparent,rgba(255,123,114,.13),transparent)}
+.bfr.hl i,.bfr.hw i{height:22px!important}
+.bfr.hl .m,.bfr.hw .m{font-size:15px}
+.bfr .m small{display:block;font-family:var(--num);font-size:12px;font-weight:800}
+.bfh{display:grid;grid-template-columns:minmax(0,1fr) 112px minmax(0,1fr);font-family:var(--num);font-size:13px;margin-bottom:10px;gap:8px}
+.bfh span:first-child{text-align:right}
+.quotes{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:14px;margin-top:16px}
+.quotes blockquote{margin:0;background:var(--panel);border:1px solid var(--line);border-radius:16px;padding:22px 20px 18px;font-size:15px;position:relative}
+.quotes blockquote::before{content:"\201C";position:absolute;top:-6px;left:14px;font-size:54px;color:var(--y26);font-family:Georgia,serif;line-height:1}
+.quotes cite{display:block;margin-top:10px;font-style:normal;font-size:12.5px;color:var(--mute)}
+.quotes blockquote.w::before{color:var(--hot)}
+@media(max-width:900px){.quotes{grid-template-columns:minmax(0,1fr)}.bfr,.bfh{grid-template-columns:minmax(0,1fr) 92px minmax(0,1fr)}}
+</style>
+<div class="band reveal"><div class="bi"><img src="img/field.jpg" alt="" loading="lazy"></div><div class="wrap bt"><div class="big">6개 소모둠</div><div class="lt">연구는 소모둠에서, 나눔은 정기모임에서</div><div class="cp">소모둠별 월 1회 이상 대면·비대면 회의 · 최종보고서</div></div></div>
+<section id="s-voice" data-sec><div class="wrap">
+  <div class="tag reveal">위원의 목소리</div>
+  <h2 class="reveal">만족 이유에 '연구', 개선 요구에 '책무'가 새로 등장</h2>
+  <p class="lede reveal">서술 응답을 주제별로 직접 분류. 한 응답이 여러 주제에 해당 가능, 응답자 대비 비율.</p>
+  <div class="g2">
+    <div class="card reveal"><h3 style="margin:0 0 4px;font-size:19px">가장 만족스러운 점</h3><div class="sub">나비 그래프 · 응답 2025 29명, 2026 23명</div><div class="bfh"><span class="y25">2025</span><span></span><span class="y26">2026</span></div><div id="bfSat"></div></div>
+    <div class="card reveal"><h3 style="margin:0 0 4px;font-size:19px">개선이 필요한 점</h3><div class="sub">나비 그래프 · 응답 2025 24명, 2026 18명</div><div class="bfh"><span class="y25">2025</span><span></span><span class="y26">2026</span></div><div id="bfImp"></div></div>
+  </div>
+  <div class="quotes reveal stag" id="quotes"></div>
+</div></section>
+
+<style>
+.bub{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:16px}
+.bub .field{display:flex;flex-wrap:wrap;gap:10px;align-items:center;justify-content:center;min-height:280px;padding:10px}
+.bub .b{border-radius:50%;display:flex;flex-direction:column;align-items:center;justify-content:center;text-align:center;font-size:12.5px;font-weight:700;color:#0d1117;padding:6px;transform:scale(0);transition:transform .9s cubic-bezier(.3,1.5,.5,1);line-height:1.2}
+.bub .b b{font-family:var(--num);font-size:1.5em}
+.bub .b.pulse{color:#0d1117!important}.bub .b.pulse::after{border-color:var(--y26)}
+.bub .b:hover{transform:scale(1.12)!important;transition:transform .3s}
+.shown .bub .b{transform:scale(1)}
+.bub .b.z{background:transparent!important;border:2px dashed var(--line);color:var(--mute)}
+.shift{display:grid;grid-template-columns:minmax(0,1fr) 60px minmax(0,1fr);gap:12px;align-items:center;margin-top:16px}
+.shift .card h3{margin:0 0 6px;font-size:18px}
+.shift .card p{margin:0;color:var(--mute);font-size:14.5px}
+.shift .arrow{font-family:var(--num);font-size:34px;color:var(--y26);text-align:center}
+@media(max-width:800px){.bub,.shift{grid-template-columns:minmax(0,1fr)}.shift .arrow{transform:rotate(90deg)}}
+</style>
+<div class="band reveal"><div class="bi"><img src="img/pickle.jpg" alt="" loading="lazy"></div><div class="wrap bt"><div class="big">40%</div><div class="lt">2년 연속 희망 주제 1위, 실기 연수</div><div class="cp">설문 희망 주제 응답 중 실기 연수 비율 · 2025년 32%</div></div></div>
+<section id="s-next" data-sec><div class="wrap">
+  <div class="tag reveal">다음 주제</div>
+  <h2 class="reveal">희망 주제 1위, 2년 연속 '실기 연수'</h2>
+  <p class="lede reveal">희망 주제 작성자 중 2025년 32%, 2026년 40%가 실기 연수 선택. '무엇을 가르칠까'에서 '어떻게 연구하고 남길까'로 관심 이동.</p>
+  <div class="card reveal"><div class="sub">버블 그래프 · 원 크기 = 응답자 대비 비율 · 응답 2025 22명, 2026 15명</div>
+    <div class="bub" id="bub"></div>
+  </div>
+  <div class="shift reveal">
+    <div class="card"><h3 class="y25">2025: 수업 콘텐츠</h3><p>교과서 활용 수업, 탐구수업과 논술형 평가, 깊이 있는 학습을 위한 교육과정 설계, 뉴스포츠 종목</p></div>
+    <div class="arrow">→</div>
+    <div class="card"><h3 class="y26">2026: 연구 방법과 축적</h3><p>현장연구법, 연구회 철학 공유, 실기연수·수업 시연 기록 축적, 연구 결과와 적용 사례 공유의 자리</p></div>
+  </div>
+</div></section>
+
+<style>
+.ins{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:16px}
+.ic{background:linear-gradient(160deg,rgba(28,35,48,.92),var(--panel));border:1px solid var(--line);border-radius:16px;padding:24px;position:relative;overflow:hidden}
+.ic::after{content:"";position:absolute;right:-40px;top:-40px;width:150px;height:150px;border-radius:50%;background:radial-gradient(var(--c),transparent 70%);opacity:.25;animation:pulse 6s ease-in-out infinite alternate}
+@keyframes pulse{to{transform:scale(1.35);opacity:.12}}
+.ic .k{display:inline-block;font-size:12.5px;font-weight:700;color:var(--c);border:1px solid var(--c);border-radius:999px;padding:2px 10px}
+.ic h3{margin:10px 0 10px;font-size:20px;line-height:1.3}
+.ic .ev{font-size:14px;color:var(--mute);margin:0 0 12px}
+.ic .do{font-size:15px;margin:0;padding-top:12px;border-top:1px dashed var(--line)}
+.ic .do b{color:var(--c)}
+@media(max-width:860px){.ins{grid-template-columns:minmax(0,1fr)}}
+</style>
+<div class="band reveal"><div class="bi"><img src="img/odyssey-group.jpg" alt="" loading="lazy"></div><div class="wrap bt"><div class="big">127명</div><div class="lt">연구 결과를 나누는 자리, 체육수업 큐레이팅</div><div class="cp">2026.11.7 P.E ODYSSEY · 최종보고서</div></div></div>
+<section id="s-insight" data-sec><div class="wrap">
+  <div class="tag reveal">연구 시사점</div>
+  <h2 class="reveal">2027-2028 연구활동을 위한 6가지 시사점</h2>
+  <p class="lede reveal">근거(설문 결과)와 제안(실행 아이디어)으로 구분. 제안은 논의 출발점용 초안.</p>
+  <div class="ins" id="ins"></div>
+</div></section>
+
+<style>
+.meth{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:16px;font-size:14.5px;color:var(--mute)}
+.meth ul{margin:0;padding-left:18px}.meth li{margin-bottom:6px}
+footer{padding:50px 0 70px;text-align:center;font-size:13px;color:var(--mute)}
+@media(max-width:760px){.meth{grid-template-columns:minmax(0,1fr)}}
+</style>
+<section id="s-method" data-sec><div class="wrap">
+  <div class="tag reveal">조사 개요</div>
+  <h2 class="reveal">조사 개요</h2>
+  <div class="meth reveal">
+    <div class="card"><ul>
+      <li>2025년: 2025.12.19-12.26, 37명 응답</li>
+      <li>2026년: 2026.12.7-12.9, 28명 응답</li>
+      <li>동일 11개 문항, 7점 척도(높을수록 긍정)</li>
+      <li>긍정 비율 = 6점과 7점 응답 합계 비율</li>
+    </ul></div>
+    <div class="card"><ul>
+      <li>응답자 이름·학교명 등 개인 식별 정보 미포함</li>
+      <li>서술 응답 인용은 뜻이 바뀌지 않는 범위에서 일부 발췌</li>
+      <li>익명 설문으로 같은 사람의 두 해 응답 연결 불가. 연도 비교는 집단 비교</li>
+      <li>하위 그룹 분석은 표본이 작아 방향 참고용</li>
+    </ul></div>
+  </div>
+</div></section>
+<footer>좋체모 2025-2026 활동 돌아보기 · 연구위원 공유용</footer>
+
+<script>
+{
+const ITEMS=[{"n": "전반적 운영 만족", "q": "교육연구회의 전반적인 운영에 만족한다.", "2025": {"m": 6.514, "d": [23, 10, 4, 0], "t": 89.2}, "2026": {"m": 6.607, "d": [19, 7, 2, 0], "t": 92.9}}, {"n": "모임 주기·시간", "q": "연구회 모임의 주기와 시간이 적절하다.", "2025": {"m": 6.108, "d": [20, 9, 4, 4], "t": 78.4}, "2026": {"m": 6.607, "d": [23, 2, 2, 1], "t": 89.3}}, {"n": "활동 내용 체계성", "q": "연구회 활동 내용이 체계적으로 구성되어 있다.", "2025": {"m": 6.622, "d": [27, 7, 2, 1], "t": 91.9}, "2026": {"m": 6.607, "d": [20, 6, 1, 1], "t": 92.9}}, {"n": "전문성 향상", "q": "연구회 활동이 나의 교육 전문성 향상에 도움이 된다.", "2025": {"m": 6.73, "d": [28, 8, 1, 0], "t": 97.3}, "2026": {"m": 6.893, "d": [25, 3, 0, 0], "t": 100.0}}, {"n": "정보·자료 유용성", "q": "연구회에서 공유되는 정보와 자료가 유용하다.", "2025": {"m": 6.649, "d": [27, 7, 3, 0], "t": 91.9}, "2026": {"m": 6.929, "d": [26, 2, 0, 0], "t": 100.0}}, {"n": "새 교육방법 습득", "q": "연구회 활동을 통해 새로운 교육 방법을 습득할 수 있다.", "2025": {"m": 6.595, "d": [26, 8, 2, 1], "t": 91.9}, "2026": {"m": 6.857, "d": [24, 4, 0, 0], "t": 100.0}}, {"n": "회원 간 의사소통", "q": "회원들 간의 의사소통이 원활하게 이루어진다.", "2025": {"m": 6.108, "d": [19, 8, 6, 4], "t": 73.0}, "2026": {"m": 6.179, "d": [14, 7, 5, 2], "t": 75.0}}, {"n": "협력적 분위기", "q": "연구회 내 협력적인 분위기가 조성되어 있다.", "2025": {"m": 6.351, "d": [22, 9, 4, 2], "t": 83.8}, "2026": {"m": 6.5, "d": [20, 4, 3, 1], "t": 85.7}}, {"n": "네트워킹 기회", "q": "다른 교사들과의 네트워킹 기회가 충분히 제공된다.", "2025": {"m": 6, "d": [17, 11, 1, 8], "t": 75.7}, "2026": {"m": 6.357, "d": [13, 12, 3, 0], "t": 89.3}}, {"n": "수업 적용 가능성", "q": "연구회에서 배운 내용을 실제 수업에 적용할 수 있다.", "2025": {"m": 6.676, "d": [27, 8, 2, 0], "t": 94.6}, "2026": {"m": 6.75, "d": [21, 7, 0, 0], "t": 100.0}}, {"n": "학생 학습 영향", "q": "연구회 활동이 학생들의 학습에 긍정적인 영향을 미친다.", "2025": {"m": 6.73, "d": [29, 6, 2, 0], "t": 94.6}, "2026": {"m": 6.857, "d": [24, 4, 0, 0], "t": 100.0}}];
+const $=id=>document.getElementById(id);
+const esc=s=>String(s).replace(/[&<>"']/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]));
+const f2=v=>v.toFixed(2);
+const NS='http://www.w3.org/2000/svg';
+
+/* 배경 모션 */
+(function(){
+  const cv=$('bgc'),cx=cv.getContext('2d'),reduce=matchMedia('(prefers-reduced-motion:reduce)').matches;
+  let W,H,P=[],MX=-1e4,MY=-1e4;
+  addEventListener('pointermove',e=>{MX=e.clientX*devicePixelRatio;MY=e.clientY*devicePixelRatio},{passive:true});
+  function size(){W=cv.width=innerWidth*devicePixelRatio;H=cv.height=innerHeight*devicePixelRatio;
+    const n=innerWidth<700?26:54;P=Array.from({length:n},()=>({x:Math.random()*W,y:Math.random()*H,vx:(Math.random()-.5)*.25*devicePixelRatio,vy:(Math.random()-.5)*.25*devicePixelRatio,r:(Math.random()*1.6+.6)*devicePixelRatio,c:Math.random()<.5?'88,166,255':'198,241,53'}))}
+  function draw(){
+    cx.clearRect(0,0,W,H);const L=150*devicePixelRatio;
+    for(let i=0;i<P.length;i++){const a=P[i];
+      a.x+=a.vx;a.y+=a.vy;if(a.x<0||a.x>W)a.vx*=-1;if(a.y<0||a.y>H)a.vy*=-1;
+      const mdx=a.x-MX,mdy=a.y-MY,md=Math.hypot(mdx,mdy),MR=170*devicePixelRatio;
+      if(md<MR){a.x+=mdx/md*1.4;a.y+=mdy/md*1.4;cx.strokeStyle=`rgba(${a.c},${.35*(1-md/MR)})`;cx.lineWidth=devicePixelRatio;cx.beginPath();cx.moveTo(a.x,a.y);cx.lineTo(MX,MY);cx.stroke()}
+      for(let j=i+1;j<P.length;j++){const b=P[j],d=Math.hypot(a.x-b.x,a.y-b.y);
+        if(d<L){cx.strokeStyle=`rgba(${a.c},${.12*(1-d/L)})`;cx.lineWidth=devicePixelRatio;cx.beginPath();cx.moveTo(a.x,a.y);cx.lineTo(b.x,b.y);cx.stroke()}}
+      cx.fillStyle=`rgba(${a.c},.5)`;cx.beginPath();cx.arc(a.x,a.y,a.r,0,7);cx.fill()}
+    if(!reduce&&!document.hidden)requestAnimationFrame(draw)}
+  size();draw();addEventListener('resize',size);
+  document.addEventListener('visibilitychange',()=>{if(!document.hidden&&!reduce)draw()});
+})();
+
+/* 목차 */
+const secs=[...document.querySelectorAll('[data-sec]')];
+const tocN=['요약','연구회 활동','응답자','11개 문항','상승 지점','남은 과제','지속 참여','위원의 목소리','다음 주제','연구 시사점','조사 개요'];
+$('tocNav').innerHTML=secs.map((s,i)=>`<a href="#${s.id}"><b>${i+1}</b>${tocN[i]}</a>`).join('');
+const links=[...$('tocNav').children];
+let cur=-1;
+function onScroll(){
+  const y=scrollY+innerHeight*.35;let a=0;
+  secs.forEach((s,i)=>{if(s.offsetTop<=y)a=i});
+  const h=document.documentElement.scrollHeight-innerHeight;
+  $('bar').style.width=(h>0?scrollY/h*100:0)+'%';
+  if(innerHeight+scrollY>=document.documentElement.scrollHeight-4)a=secs.length-1;
+  if(a===cur)return;cur=a;
+  links.forEach((l,i)=>{l.classList.toggle('on',i===a);l.classList.toggle('past',i<a)});
+  const nv=$('tocNav'),L=links[a];nv.scrollTo({left:L.offsetLeft-nv.clientWidth/2+L.offsetWidth/2,behavior:'smooth'});
+}
+addEventListener('scroll',onScroll,{passive:true});addEventListener('resize',onScroll);
+
+/* 방사형 */
+(function(){
+  const c=200,R=135,n=ITEMS.length,mn=5.5,mx=7;
+  const pt=(i,v)=>{const a=-Math.PI/2+i*2*Math.PI/n,r=R*Math.max(0,(v-mn)/(mx-mn));return[c+r*Math.cos(a),c+r*Math.sin(a)]};
+  let s=`<svg viewBox="-70 -6 540 412">`;
+  [6,6.5,7].forEach(v=>{s+=`<polygon points="${ITEMS.map((_,i)=>pt(i,v).join(',')).join(' ')}" fill="none" stroke="#30363d"/>`;const p=pt(0,v);s+=`<text x="${p[0]+4}" y="${p[1]+4}" fill="#8b949e" font-size="10" font-family="Outfit">${v.toFixed(1)}</text>`});
+  ITEMS.forEach((_,i)=>{const p=pt(i,7);s+=`<line x1="${c}" y1="${c}" x2="${p[0]}" y2="${p[1]}" stroke="#30363d"/>`});
+  [['2025','#58a6ff'],['2026','#c6f135']].forEach(([y,col])=>{s+=`<polygon class="poly" points="${ITEMS.map((d,i)=>pt(i,d[y].m).join(',')).join(' ')}" fill="${col}" fill-opacity=".16" stroke="${col}" stroke-width="2.2"/>`});
+  const RK={'모임 주기·시간':'#c6f135','네트워킹 기회':'#c6f135','회원 간 의사소통':'#ff7b72'};
+  ITEMS.forEach((d,i)=>{const col=RK[d.n];if(!col)return;const p=pt(i,d['2026'].m);s+=`<circle cx="${p[0]}" cy="${p[1]}" r="6" fill="${col}"><animate attributeName="r" values="5;8;5" dur="1.8s" repeatCount="indefinite"/></circle><circle cx="${p[0]}" cy="${p[1]}" r="6" fill="none" stroke="${col}" stroke-width="2"><animate attributeName="r" values="6;22" dur="1.8s" repeatCount="indefinite"/><animate attributeName="opacity" values="1;0" dur="1.8s" repeatCount="indefinite"/></circle>`});
+  ITEMS.forEach((d,i)=>{const a=-Math.PI/2+i*2*Math.PI/n,x=c+(R+30)*Math.cos(a),y=c+(R+24)*Math.sin(a),an=Math.abs(Math.cos(a))<.2?'middle':Math.cos(a)>0?'start':'end';
+    const col=RK[d.n],big=col?14:11.5;
+    s+=`<text x="${x}" y="${y}" text-anchor="${an}" fill="${col||'#e6edf3'}" font-size="${big}" font-weight="${col?800:600}">${esc(d.n)}</text><text x="${x}" y="${y+(col?17:14)}" text-anchor="${an}" fill="${col||'#8b949e'}" font-size="${col?13:11}" font-family="Outfit" font-weight="700">${f2(d['2025'].m)} → ${f2(d['2026'].m)}</text>`});
+  $('radar').insertAdjacentHTML('beforeend',s+'</svg>');
+})();
+
+const K=[['11개 문항 종합 평균',6.46,6.65,2,'',''],['전반적 운영 만족',6.51,6.61,2,'',''],['긍정 100% 문항',0,5,0,'개',' / 11'],['지속 참여 의향',86.5,78.6,1,'%','']];
+$('kpis').innerHTML=K.map((k,i)=>`<div class="kpi ${i===0||i===2?'glowb':''}"><div class="k">${k[0]}</div><div class="v y26"><span data-count="${k[2]}" data-dec="${k[3]}">0</span>${k[4]}<small style="font-size:.42em;color:var(--mute)">${k[5]}</small></div><div class="s">2025 <b class="y25">${k[1]}${k[4]}</b> → 2026 <b class="y26">${k[2]}${k[4]}</b></div></div>`).join('');
+
+/* 응답자 */
+$('pies').innerHTML=[[2025,27,37],[2026,21,28]].map(([y,m,t])=>`<div class="pie"><div class="c" data-pie="${m/t*100}" data-col="${y==2025?'#58a6ff':'#c6f135'}"><span>${Math.round(m/t*100)}%<small>중 ${m} · 고 ${t-m}</small></span></div><div class="y ${y==2025?'y25':'y26'}"><b>${y}</b></div></div>`).join('');
+const CR=['5년 미만','5-10년','11-15년','16-20년','21년+'],C25=[6,11,5,7,8],C26=[4,8,6,2,8];
+const cmax=Math.max(...C25.map(v=>v/37),...C26.map(v=>v/28));
+$('cols').innerHTML=CR.map((_,i)=>{const a=C25[i]/37*100,b=C26[i]/28*100;return `<div class="g"><div data-h="${a/cmax/100*88}" style="background:var(--y25)"><span class="y25">${Math.round(a)}</span></div><div data-h="${b/cmax/100*88}" style="background:var(--y26)"><span class="y26">${Math.round(b)}</span></div></div>`}).join('');
+$('cl').innerHTML=CR.map(c=>`<span>${c}</span>`).join('');
+const WR=['1-3년','4-6년','7-10년','10년+'],WC=['#c6f135','#3fb9a0','#58a6ff','#a78bfa'],W25=[21,2,6,8],W26=[14,4,5,5];
+$('waf').innerHTML=[[2025,W25],[2026,W26]].map(([y,a])=>{let k=0;return `<div><div class="lab ${y==2025?'y25':'y26'}"><b>${y}</b> · ${a.reduce((p,q)=>p+q,0)}명</div><div class="sq">${a.map((v,i)=>Array.from({length:v},()=>`<i style="background:${WC[i]};transition-delay:${(k++)*22}ms"></i>`).join('')).join('')}</div></div>`}).join('');
+$('wafk').innerHTML=WR.map((w,i)=>`<span><i style="background:${WC[i]}"></i>${w} (${W25[i]} → ${W26[i]})</span>`).join('');
+
+/* 덤벨 */
+const pos=v=>Math.max(0,Math.min(100,(v-5)/2*100));
+const KEY={'모임 주기·시간':['','최대 상승'],'네트워킹 기회':['','상승 2위'],'정보·자료 유용성':['','2026 최고점'],'회원 간 의사소통':['w','2년 연속 최하위'],'활동 내용 체계성':['w','유일한 하락']};
+const sorted=[...ITEMS].sort((a,b)=>b['2026'].m-a['2026'].m);
+$('dumb').innerHTML=sorted.map(d=>{
+  const a=d['2025'].m,b=d['2026'].m,dl=b-a,lo=Math.min(a,b),hi=Math.max(a,b);
+  const c=dl>=.25?'var(--y26)':dl<0?'var(--hot)':'var(--ink)';
+  const k=KEY[d.n];
+  return `<div class="dr ${k?'key '+k[0]:'dim'}" data-tip="${esc(d.q)}
+2025 ${f2(a)} → 2026 ${f2(b)}
+긍정 비율 ${d['2025'].t}% → ${d['2026'].t}%"><div class="nm">${esc(d.n)}${k?`<em class="bdg ${k[0]}">${k[1]}</em>`:''}</div><div class="tr"><div class="ln" data-l="${pos(lo)}" data-w="${pos(hi)-pos(lo)}" style="left:0;width:0"></div><div class="dt d25" data-x="${pos(a)}" style="left:0"></div><div class="dt d26 ${k?'pulse':''}" data-x="${pos(b)}" style="left:0"></div></div><div class="dl"><span>${f2(b)}</span><b style="color:${c}">${dl>=0?'+':''}${f2(dl)}</b></div></div>`}).join('');
+
+/* 기울기 선 */
+function slope(el){
+  const svg=el instanceof Element?el:$('slope'),W=svg.clientWidth,H=440,top=24,bot=26,lx=46,rx=W<520?W-130:W-170;
+  const y=v=>top+(7-v)/(7-5.95)*(H-top-bot);
+  const lay=(arr)=>{const s=arr.map((v,i)=>({i,y:y(v)})).sort((a,b)=>a.y-b.y);for(let k=1;k<s.length;k++)if(s[k].y<s[k-1].y+15)s[k].y=s[k-1].y+15;const o=[];s.forEach(e=>o[e.i]=e.y);return o};
+  const L=lay(ITEMS.map(d=>d['2025'].m)),R=lay(ITEMS.map(d=>d['2026'].m));
+  let s=`<text x="${lx}" y="14" text-anchor="middle" fill="#58a6ff" font-size="12" font-family="Outfit" font-weight="700">2025</text><text x="${rx}" y="14" text-anchor="middle" fill="#c6f135" font-size="12" font-family="Outfit" font-weight="700">2026</text>`;
+  s+=`<line x1="${lx}" y1="${top}" x2="${lx}" y2="${H-bot}" stroke="#30363d"/><line x1="${rx}" y1="${top}" x2="${rx}" y2="${H-bot}" stroke="#30363d"/>`;
+  ITEMS.forEach((d,i)=>{const a=d['2025'].m,b=d['2026'].m,dl=b-a,col=dl>=.25?'#c6f135':dl<0?'#ff7b72':'#6e7681',w=dl>=.25||dl<0?2.6:1.4;
+    s+=`<line class="sl" x1="${lx}" y1="${y(a)}" x2="${rx}" y2="${y(b)}" stroke="${col}" stroke-width="${w}" style="transition-delay:${i*80}ms"/>`;
+    s+=`<circle cx="${lx}" cy="${y(a)}" r="3.5" fill="#58a6ff"/><circle cx="${rx}" cy="${y(b)}" r="4" fill="${col==='#6e7681'?'#c6f135':col}"/>`;
+    s+=`<text x="${lx-8}" y="${L[i]+4}" text-anchor="end" fill="#8b949e" font-size="10.5" font-family="Outfit">${f2(a)}</text>`;
+    s+=`<text x="${rx+8}" y="${R[i]+4}" fill="${dl>=.25?'#c6f135':dl<0?'#ff7b72':'#e6edf3'}" font-size="11">${esc(d.n)} <tspan font-family="Outfit" font-weight="700">${f2(b)}</tspan></text>`});
+  svg.innerHTML=s;
+}
+new ResizeObserver(()=>slope()).observe($('slope'));
+
+$('ceil').innerHTML=ITEMS.filter(d=>d['2026'].t===100).map(d=>`<div><b>${f2(d['2026'].m)}</b>${esc(d.n)}</div>`).join('');
+$('all7').innerHTML=[[2025,12,37],[2026,12,28]].map(([y,a,t])=>`<div style="display:flex;align-items:center;gap:10px;margin-bottom:8px"><span class="n ${y==2025?'y25':'y26'}" style="width:40px;font-size:13px">${y}</span><div style="flex:1;height:22px;background:var(--panel2);border-radius:6px;overflow:hidden"><div data-w="${a/t*100}" style="width:0;height:100%;background:${y==2025?'var(--y25)':'var(--y26)'};transition:width 1.1s ease"></div></div><span class="n" style="width:92px;text-align:right">${Math.round(a/t*100)}% <small style="color:var(--mute);font-weight:400">(${a}/${t})</small></span></div>`).join('');
+
+$('tbl').innerHTML=`<thead><tr><th>문항</th><th>2025 평균</th><th>2026 평균</th><th>변화</th><th>2025 긍정</th><th>2026 긍정</th><th>2026 7점 비율</th></tr></thead><tbody>${ITEMS.map(d=>{const dl=d['2026'].m-d['2025'].m,t=d['2026'].d.reduce((a,b)=>a+b,0);const k=KEY[d.n];return `<tr class="${k?'':'dim'}" style="${k?`background:${k[0]?'rgba(255,123,114,.09)':'rgba(198,241,53,.08)'}`:''}"><td>${esc(d.n)}${k?`<em class="bdg ${k[0]}">${k[1]}</em>`:''}</td><td class="y25">${f2(d['2025'].m)}</td><td class="y26">${f2(d['2026'].m)}</td><td style="color:${dl>=.25?'var(--y26)':dl<0?'var(--hot)':'var(--ink)'}">${dl>=0?'+':''}${f2(dl)}</td><td>${d['2025'].t}%</td><td>${d['2026'].t}%</td><td>${Math.round(d['2026'].d[0]/t*100)}%</td></tr>`}).join('')}</tbody>`;
+
+/* 게이지 */
+function gauge(name,a,b){const C=Math.PI*80,C2=Math.PI*60;
+  return `<div class="gauge"><svg viewBox="0 0 200 116"><path d="M20 100 A80 80 0 0 1 180 100" fill="none" stroke="#21262d" stroke-width="14" stroke-linecap="round"/><path class="arc" d="M20 100 A80 80 0 0 1 180 100" fill="none" stroke="#c6f135" stroke-width="14" stroke-linecap="round" stroke-dasharray="${C}" stroke-dashoffset="${C}" data-off="${C*(1-b/100)}"/><path d="M40 100 A60 60 0 0 1 160 100" fill="none" stroke="#21262d" stroke-width="9" stroke-linecap="round"/><path class="arc" d="M40 100 A60 60 0 0 1 160 100" fill="none" stroke="#58a6ff" stroke-width="9" stroke-linecap="round" stroke-dasharray="${C2}" stroke-dashoffset="${C2}" data-off="${C2*(1-a/100)}"/><text x="100" y="92" text-anchor="middle" fill="#c6f135" font-family="Outfit" font-weight="800" font-size="26">${b}%</text><text x="100" y="112" text-anchor="middle" fill="#58a6ff" font-family="Outfit" font-size="12">2025 ${a}%</text></svg><div class="t">${name}</div></div>`}
+$('gauges').innerHTML=gauge('모임 주기·시간',78,89)+gauge('네트워킹 기회',76,89);
+
+/* 분포 */
+const DC=['var(--y26)','#8fb52a','var(--warm)','var(--hot)'],DN=['7점','6점','5점','4점 이하'];
+$('dist').innerHTML=[...ITEMS].sort((a,b)=>a['2026'].t-b['2026'].t).map(d=>{
+  const row=y=>{const t=d[y].d.reduce((a,b)=>a+b,0);return `<div class="lr"><span class="yr">${y}</span><div class="row">${d[y].d.map((v,i)=>`<span data-w="${v/t*100}" style="background:${DC[i]}" data-tip="${DN[i]} ${v}명">${v/t>=.08?Math.round(v/t*100)+'%':''}</span>`).join('')}</div></div>`};
+  const DA={'회원 간 의사소통':['weak','긍정 73% → 75%','w'],'네트워킹 기회':['kk','4점 이하 22% → 0%',''],'모임 주기·시간':['kk','긍정 78% → 89%','']}[d.n];
+  return `<div class="ds ${DA?DA[0]:'dim'}"><div class="nm">${esc(d.n)}${DA?`<em class="bdg ${DA[2]}" style="display:table;margin:4px 0 0">${DA[1]}</em>`:''}</div><div class="pair">${row('2025')}${row('2026')}</div></div>`}).join('');
+
+/* 히트맵 */
+const HM=[['학교급'],['중학교','27/21',[6.47,6.71,6.15,6.43,6.04,6.38,5.96,6.62]],['고등학교','10/7',[6.43,6.48,6,5.43,5.9,6.29,6.5,6.57]],
+ ['교직 경력'],['5년 미만','6/4',[6.5,6.91,6.5,6.5,6.17,6.5,4.83,7]],['5-10년','11/8',[6.61,6.45,6.45,6,6.36,6.38,6.18,6]],['11-15년','5/6',[6.36,6.55,5.6,5.83,5.4,6,6.6,6.67]],['16-20년','7/2',[6.05,7,5.14,7,5.43,7,6.14,7]],['21년 이상','8/8',[6.65,6.7,6.5,6.25,6.25,6.38,6.62,6.88]],
+ ['연구회 참여 기간'],['1-3년','21/14',[6.46,6.7,6.38,6.43,6.1,6.43,5.76,6.36]],['4-6년','2/4',[6.05,6.77,6,6.25,5.5,6.5,6.5,7]],['7-10년','6/5',[6.42,6.42,5.33,5.6,5.33,6,6.5,6.6]],['10년 이상','8/5',[6.59,6.64,6,6,6.38,6.4,6.62,7]]];
+const SPOT={'5년 미만|6':'A','5년 미만|7':'A','고등학교|3':'B','7-10년|2':'C','7-10년|3':'C','16-20년|2':'D','16-20년|3':'D'},HC=['11문항 종합','의사소통','네트워킹','모임 시간'];
+const hc=v=>{const t=Math.max(0,Math.min(1,(v-5)/2)),st=[[255,123,114],[240,180,76],[198,241,53]],k=t<.5?0:1,u=t<.5?t*2:(t-.5)*2,a=st[k],b=st[k+1];return `rgb(${a.map((x,i)=>Math.round(x+(b[i]-x)*u)).join(',')})`};
+$('heat').innerHTML=`<thead><tr><th>그룹</th><th colspan="2">11문항 종합</th><th colspan="2">의사소통</th><th colspan="2">네트워킹</th><th colspan="2">모임 시간</th></tr><tr><th></th>${'<th class="y25">25</th><th class="y26">26</th>'.repeat(4)}</tr></thead><tbody>${HM.map(r=>r.length===1?`<tr class="grp"><td colspan="9">${r[0]}</td></tr>`:`<tr><td>${r[0]} <small style="color:var(--mute);font-weight:400">(${r[1]})</small></td>${r[2].map((v,j)=>{const sp=SPOT[r[0]+'|'+j];return `<td class="${sp?'spot':'dc'}" style="background:${hc(v)}" data-tip="${r[0]} · ${HC[Math.floor(j/2)]} ${j%2?'2026':'2025'}
+평균 ${v.toFixed(2)}">${v.toFixed(2)}${sp?`<sup>${sp}</sup>`:''}</td>`}).join('')}</tr>`).join('')}</tbody>`;
+
+/* 지속 참여 */
+function donut(id,yr,p,n,tot,cap){
+  const C=2*Math.PI*52,col=yr==2025?'#58a6ff':'#c6f135';
+  $(id).innerHTML=`<svg viewBox="0 0 140 140"><circle cx="70" cy="70" r="52" fill="none" stroke="#21262d" stroke-width="14"/><circle class="arc" cx="70" cy="70" r="52" fill="none" stroke="${col}" stroke-width="14" stroke-linecap="round" stroke-dasharray="${C}" stroke-dashoffset="${C}" data-off="${C*(1-p/100)}" transform="rotate(-90 70 70)"/><text x="70" y="74" text-anchor="middle" fill="#e6edf3" font-family="Outfit" font-weight="800" font-size="27">${p}%</text><text x="70" y="94" text-anchor="middle" fill="#8b949e" font-size="11">${n} / ${tot}명</text></svg><div class="cap"><b class="${yr==2025?'y25':'y26'}">${yr}</b> · ${cap}</div>`}
+donut('dn25',2025,86.5,32,37,'"2026년에도 참가"');
+donut('dn26',2026,78.6,22,28,'"2027-2028년에도 참가"');
+const LO=[['1-3년',86,71,'18/21','10/14'],['4-6년',50,75,'1/2','3/4'],['7-10년',83,100,'5/6','5/5'],['10년 이상',100,80,'8/8','4/5']];
+const lp=v=>(v-40)/60*100;
+$('lol').innerHTML=LO.map((r,i)=>`<div class="r ${i?'dim':'k'}"><div class="nm">${r[0]}${i?'':'<em class="bdg w" style="display:table;margin:4px 0 0">-15%p</em>'}</div><div><div class="tk"><div class="st" data-w="${lp(r[1])}" style="background:var(--y25);opacity:.5"></div><div class="pt" data-x="${lp(r[1])}" style="background:var(--y25)" data-tip="2025 ${r[3]}명 지속 의향">${r[1]}</div></div><div class="tk"><div class="st" data-w="${lp(r[2])}" style="background:var(--y26);opacity:.5"></div><div class="pt ${i?'':'pulse'}" data-x="${lp(r[2])}" style="background:${i?'var(--y26)':'var(--hot)'};color:${i?'#0d1117':'#ff7b72'}" data-tip="2026 ${r[4]}명 지속 의향">${r[2]}</div></div></div></div>`).join('')+`<div style="display:flex;justify-content:space-between;margin-left:82px;font-family:var(--num);font-size:11px;color:var(--mute)"><span>40%</span><span>70%</span><span>100%</span></div>`;
+const BU=[['2025 계속 참여','32명',6.48,'var(--y25)'],['2025 쉬어감','5명',6.35,'rgba(88,166,255,.45)'],['2026 계속 참여','22명',6.71,'var(--y26)'],['2026 쉬어감','6명',6.44,'rgba(198,241,53,.45)']];
+$('bul').innerHTML=BU.map(b=>`<div class="r"><div class="lb"><span>${b[0]} <small style="color:var(--mute)">${b[1]}</small></span><b>${b[2].toFixed(2)}</b></div><div class="tr"><i data-w="${(b[2]-5)/2*100}" style="background:${b[3]}"></i></div></div>`).join('');
+
+/* 서술 응답 */
+const bf=(id,rows)=>{const mx=Math.max(...rows.flatMap(r=>[r[1],r[2]]));
+  $(id).innerHTML=rows.map(r=>{const h=r[3],dd=r[2]-r[1];return `<div class="bfr ${h||'dim'}" data-tip="${r[0]}
+2025 ${r[1]}% → 2026 ${r[2]}%"><div class="l">${r[1]}%<i class="${h?'shine':''}" data-w="${r[1]/mx*100}"></i></div><div class="m">${r[0]}${h?`<small>${dd>0?'+':''}${dd}%p</small>`:''}</div><div class="r"><i class="${h?'shine':''}" data-w="${r[2]/mx*100}"></i>${r[2]}%</div></div>`}).join('')};
+bf('bfSat',[['수업 배움',38,30],['사람·열정',31,35],['나눔·공유',24,30],['연구 문화',7,26,'hl'],['소모둠',17,22],['성찰·동기',10,17],['운영',14,13]]);
+bf('bfImp',[['"없음"',33,11,'hl'],['참여·책무',4,33,'hw'],['소모둠 구조',25,17],['실기 연수',13,17],['시간·부담',4,17],['깊이·체계',8,11],['나눔 콘텐츠',8,0]]);
+
+const Q=[
+ ['내 수업이 우리 학교 안에서만 끝나지 않고 내가 나눈 것이 다른 누군가에게도 닿고 있다는 걸 알게 되면 내 노력이 헛되지 않았다는 생각이 든다.','2026 · 만족스러운 점',''],
+ ['소모둠 연구 모임이 가장 큰 도움이 되었습니다. 이를 통해 연구자로서의 정체성을 확립할 수 있었습니다.','2026 · 만족스러운 점',''],
+ ['저경력임에도 불구하고 무언가를 배워서 수업에 적용할 수 있는 점, 교사로서 멘토 선생님들이 생긴 점','2025 · 만족스러운 점',''],
+ ['다양한 소모둠 활동은 좋은 면도 있으나 때로는 수박 겉핥기처럼 따라가는 경험을 제공하기도 하는 것 같습니다.','2026 · 개선할 점','w'],
+ ['일부 구성원이 적극적으로 참여하지 않거나 무임승차하는 문제가 발생하였으며, 특정 구성원에게 업무가 집중되는 현상도 나타남.','2026 · 개선할 점','w'],
+ ['소모둠별 주제연구와 개인연구가 바쁘게 진행되다 보니 다른 모둠의 연구 내용을 충분히 이해하기 어려운 측면이 있음.','2026 · 희망 주제','w']];
+$('quotes').innerHTML=Q.map(q=>`<blockquote class="${q[2]}">${esc(q[0])}<cite>${q[1]}</cite></blockquote>`).join('');
+
+/* 버블 */
+const NX=[['실기 연수',32,40,'#c6f135'],['수업·평가',32,20,'#58a6ff'],['연구방법·철학',0,27,'#a78bfa'],['공유·기록 축적',5,20,'#3fb9a0'],['AI·디지털',5,7,'#f0b44c'],['관계 활동',5,0,'#ff7b72']];
+$('bub').innerHTML=[['2025',1],['2026',2]].map(([y,k])=>`<div><div class="n ${y=='2025'?'y25':'y26'}" style="text-align:center;font-size:18px">${y}</div><div class="field">${NX.map((r,i)=>{const v=r[k],d=v?Math.round(54+Math.sqrt(v)*21):64;const nw=k===2&&r[2]-r[1]>=15;return `<div class="b ${v?'':'z'} ${nw?'pulse':''}" data-tip="${r[0]}
+2025 ${r[1]}% → 2026 ${r[2]}%" style="color:${nw?r[3]:'#0d1117'};width:${d}px;height:${d}px;background:${r[3]};transition-delay:${i*90}ms;font-size:${v>=20?13:11}px">${v>=20||!v?r[0]:''}<b>${v}%</b>${v&&v<20?`<span style="font-size:9.5px">${r[0]}</span>`:''}</div>`}).join('')}</div></div>`).join('');
+
+/* 시사점 */
+const I=[
+ ['#c6f135','유지','수업·전문성 영역은 지켜야 할 강점','근거: 전문성·자료·교육방법·수업 적용·학생 영향 5개 문항 6-7점 100%','제안: 정모의 <b>배움·채움·나눔</b> 구조와 소모둠 1인 1연구 유지, 새 시도는 관계와 기록 축적에 집중'],
+ ['#ff7b72','보완','소모둠의 벽을 낮추는 교차 활동 필요','근거: 의사소통 2년 연속 최하위(6.11 → 6.18), "다른 모둠 연구 이해 어려움", "같은 소모둠이 아니면 소통 어려움"','제안: 분기별 <b>소모둠 교차 피드백</b>(다른 모둠 1곳 의견 나누기), 정모 한 꼭지는 섞인 조 활동으로 운영'],
+ ['#ff7b72','보완','참여 약속을 함께 정하고 공유','근거: 책무·출석 언급 1명 → 6명(유령회원, 무임승차, 불참 규정, 업무 쏠림)','제안: 2027 첫 모임에서 <b>참여 약속</b>(출석 기준, 소모둠 역할 분담, 홍보 등 운영 업무 순환) 위원 합의로 결정'],
+ ['#58a6ff','성장','신입 위원이 2년을 함께할 수 있는 구조','근거: 참여 1-3년차 지속 의향 86% → 71%, "신입을 챙길 시스템", "소모둠마다 경력 위원 1명"','제안: 소모둠 편성 시 <b>경력 위원 1명 이상 배치</b>, 개학 전 주제 탐색 모임, 신입 1:1 짝꿍 위원'],
+ ['#3fb9a0','축적','연구 결과를 영상과 자료집으로 남기기','근거: 2025 "짧은 영상으로 나눔", 2026 "실기연수·수업 시연 자료 축적", "결과와 적용 사례를 나누는 자리"','제안: 위원별 <b>10분 수업 노하우 영상</b>과 큐레이팅 결과를 한곳에 모은 연구회 자료집'],
+ ['#a78bfa','배움','실기 연수와 현장연구법을 정모 고정 순서로','근거: 실기 연수 2년 연속 희망 주제 1위(32% → 40%), 연구방법·철학 0% → 27%','제안: 소모둠별 실기 종목을 정해 개정 교육과정과 연결해 발표, 반기 1회 <b>현장연구법 시간</b> 운영']];
+$('ins').innerHTML=I.map(x=>`<div class="ic reveal" style="--c:${x[0]}"><span class="k">${x[1]}</span><h3>${x[2]}</h3><p class="ev">${x[3]}</p><p class="do">${x[4]}</p></div>`).join('');
+
+/* 연구회 활동 */
+const AT=[['3월',40,'총회, 운영 철학 공유, 소모둠 구성'],['4월',36,'교사 4인 성장 사례, 피클볼 실기'],['5월',34,'배드민턴 수업 운영 실기'],['6월',32,'배구 수업 운영 실기'],['7월',31,'다음 학기 평가계획서 작성'],['8월',28,'AI와 체육의 만남 연수, 움직임 수행 소모둠 발표'],['9월',30,'팀워크 워크숍(1박 2일), 소모둠 발표'],['10월',28,'큐레이팅 리허설, 5분 스피치']];
+function att(el){
+  const svg=el instanceof Element?el:$('att'),W=svg.clientWidth,H=300,l=40,r=24,tp=34,b=40,mn=20,mx=44;
+  const x=i=>l+i*(W-l-r)/(AT.length-1),y=v=>tp+(mx-v)/(mx-mn)*(H-tp-b);
+  let s=`<defs><linearGradient id="ag" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#c6f135" stop-opacity=".35"/><stop offset="1" stop-color="#c6f135" stop-opacity="0"/></linearGradient></defs>`;
+  [25,30,35,40].forEach(v=>s+=`<line x1="${l}" x2="${W-r}" y1="${y(v)}" y2="${y(v)}" stroke="#30363d" stroke-dasharray="3 5"/><text x="${l-8}" y="${y(v)+4}" text-anchor="end" fill="#8b949e" font-size="11" font-family="Outfit">${v}</text>`);
+  const P=AT.map((d,i)=>[x(i),y(d[1])]);
+  s+=`<path class="fillA" d="M${P.map(p=>p.join(',')).join('L')}L${x(AT.length-1)},${H-b}L${l},${H-b}Z" fill="url(#ag)"/>`;
+  s+=`<polyline class="ar" points="${P.map(p=>p.join(',')).join(' ')}" fill="none" stroke="#c6f135" stroke-width="3.5" stroke-linejoin="round" style="filter:drop-shadow(0 0 8px rgba(198,241,53,.6))"/>`;
+  AT.forEach((d,i)=>{const k=i===0||i===AT.length-1;s+=`<g data-tip="${d[0]} · ${d[1]}명\n${d[2]}" style="cursor:default"><circle cx="${P[i][0]}" cy="${P[i][1]}" r="16" fill="transparent"/><circle cx="${P[i][0]}" cy="${P[i][1]}" r="${k?7:5}" fill="${k?(i?'#ff7b72':'#c6f135'):'#0d1117'}" stroke="${i&&k?'#ff7b72':'#c6f135'}" stroke-width="2.5"/></g><text x="${P[i][0]}" y="${P[i][1]-14}" text-anchor="middle" fill="${k?(i?'#ff7b72':'#c6f135'):'#e6edf3'}" font-family="Outfit" font-weight="800" font-size="${k?17:13}">${d[1]}</text><text x="${P[i][0]}" y="${H-14}" text-anchor="middle" fill="#8b949e" font-size="12">${d[0]}</text>`});
+  svg.innerHTML=s;
+}
+new ResizeObserver(()=>att()).observe($('att'));
+$('subs').innerHTML=[['학습자 주도성','#c6f135','학생이 만드는 학교 스포츠 스테이션, QR 하나로 보는 스포츠 소식 기록 공간'],['삶과 연계 1','#58a6ff','6명. 크로스핏·달리기 등 삶과 연계 수업 설계와 평가계획 공유'],['삶과 연계 2','#3fb9a0','4명. 총론·각론 함께 읽기, 레이저 사격 등 사례 개발. 1·2 합산 9건'],['모둠 협력 수업','#a78bfa','다양한 모둠 수업의 효과 검증, 교사 맞춤 모둠 수업 스타일 제시'],['움직임 탐구','#f0b44c','움직임 수행 주제로 8월·10월 정기모임에서 연구 발표'],['과정중심평가','#ff7b72','오개념 토론, 독서 토론으로 교육과정 재개념화']].map(s=>`<div style="--c:${s[1]}"><h4>${s[0]}</h4><p>${s[2]}</p></div>`).join('');
+$('chips').innerHTML=[['사회정서학습 체력 증진',0],['배드민턴 데이터 분석',1],['경쟁에 포용 더하기',0],['배드민턴 동작 분석 자기 피드백',1],['게이미피케이션 배구',0],['소외 없는 농구 창의적 전술',0],['바이브 코딩 배구',1],['AI 분석 레이저 사격',1],['삶과 연계 체육수업',0],['RAS 융합 치어리딩',0],['RAS 농구 수업',0]].map(c=>`<span class="${c[1]?'ai':''}">${c[0]}</span>`).join('');
+$('fun').innerHTML=[['승인',37,'#58a6ff'],['회차별 평균 참석',30.2,'#3fb9a0'],['수료',28,'#c6f135']].map(f=>`<div data-w="${f[1]/37*100}" style="background:${f[2]}" data-tip="${f[0]} ${f[1]}명${f[0]==='수료'?' (수료율 75.7%)':f[0]==='승인'?'':' (출석률 81.6%)'}">${f[0]} <b>${f[1]}</b>명</div>`).join('');
+
+/* 핵심 강조 토글 */
+document.body.classList.add('focus');
+$('focusBtn').addEventListener('click',e=>{const on=document.body.classList.toggle('focus');e.currentTarget.setAttribute('aria-pressed',on);e.currentTarget.textContent=on?'핵심 강조 켜짐':'핵심 강조 꺼짐'});
+
+/* 툴팁 */
+const tip=$('tip');
+document.addEventListener('pointerover',e=>{const el=e.target.closest('[data-tip]');if(!el){tip.classList.remove('on');return}tip.textContent=el.dataset.tip;tip.classList.add('on')});
+document.addEventListener('pointermove',e=>{if(!tip.classList.contains('on'))return;const w=tip.offsetWidth,h=tip.offsetHeight;let x=e.clientX+16,y=e.clientY+16;if(x+w>innerWidth-8)x=e.clientX-w-12;if(y+h>innerHeight-8)y=e.clientY-h-12;tip.style.left=x+'px';tip.style.top=y+'px'});
+addEventListener('scroll',()=>tip.classList.remove('on'),{passive:true});
+
+/* 카드 빛 */
+document.addEventListener('pointermove',e=>{const c=e.target.closest('.card,.kpi');if(!c)return;const r=c.getBoundingClientRect();c.style.setProperty('--mx',e.clientX-r.left+'px');c.style.setProperty('--my',e.clientY-r.top+'px')});
+
+/* 크게 보기 */
+const zov=$('zov'),zbox=$('zbox');let lastF=null;
+function resetAnim(el){
+  el.querySelectorAll('[data-w]').forEach(b=>b.style.width='0');
+  el.querySelectorAll('[data-h]').forEach(b=>b.style.height='0');
+  el.querySelectorAll('[data-x]').forEach(b=>b.style.left='0');
+  el.querySelectorAll('.arc').forEach(b=>b.style.strokeDashoffset=b.getAttribute('stroke-dasharray'));
+}
+document.querySelectorAll('.card').forEach(c=>{
+  if(!c.querySelector('svg,table,.dumb,.dist,.cols,.waf,.bub,.bfr,.lol,.bul,.ceil,.fun,.subs'))return;
+  const b=document.createElement('button');b.className='zbtn';b.type='button';b.textContent='크게 보기';b.setAttribute('aria-label','이 그래프 크게 보기');
+  b.addEventListener('click',()=>{
+    lastF=b;const cl=c.cloneNode(true);cl.querySelector('.zbtn')?.remove();
+    cl.querySelectorAll('[id]').forEach(n=>n.removeAttribute('id'));
+    cl.classList.add('shown');cl.style.opacity=1;cl.style.transform='none';
+    cl.querySelectorAll('.reveal').forEach(n=>n.classList.add('shown'));
+    zbox.innerHTML='';zbox.appendChild(cl);zov.classList.add('open');document.body.style.overflow='hidden';
+    const sv=cl.querySelector('svg[height]');
+    if(c.querySelector('#slope'))slope(sv);
+    if(c.querySelector('#att'))att(sv);
+    resetAnim(cl);requestAnimationFrame(()=>requestAnimationFrame(()=>animate(cl)));
+    $('zclose').focus();
+  });
+  c.appendChild(b);
+});
+function zclose(){zov.classList.remove('open');zbox.innerHTML='';document.body.style.overflow='';lastF&&lastF.focus()}
+$('zclose').addEventListener('click',zclose);
+zov.addEventListener('click',e=>{if(e.target===zov)zclose()});
+addEventListener('keydown',e=>{if(e.key==='Escape'&&zov.classList.contains('open'))zclose()});
+
+/* 배경 시차 */
+addEventListener('scroll',()=>{$('orbs').style.transform=`translateY(${-scrollY*.06}px)`},{passive:true});
+
+/* 사진 크게 보기 */
+document.addEventListener('click',e=>{const f=e.target.closest('figure[data-full]');if(!f)return;lastF=null;zbox.innerHTML='';const im=new Image();im.src=f.dataset.full;im.alt=f.querySelector('img').alt;zbox.appendChild(im);zov.classList.add('open');document.body.style.overflow='hidden';$('zclose').focus()});
+/* 사진 띠 시차 + 배경 색 변화 */
+const bands=[...document.querySelectorAll('.band .bi')];
+function para(){const h=document.documentElement.scrollHeight-innerHeight;
+  bands.forEach(b=>{const r=b.parentElement.getBoundingClientRect();if(r.bottom<0||r.top>innerHeight)return;b.style.transform=`translateY(${(r.top+r.height/2-innerHeight/2)*-.18}px)`})}
+addEventListener('scroll',para,{passive:true});para();
+
+/* 등장 애니메이션 */
+function animate(el){
+  el.querySelectorAll('[data-w]').forEach(b=>b.style.width=b.dataset.w+'%');
+  el.querySelectorAll('[data-h]').forEach(b=>b.style.height=b.dataset.h+'%');
+  el.querySelectorAll('[data-x]').forEach(b=>b.style.left=b.dataset.x+'%');
+  el.querySelectorAll('.ln[data-l]').forEach(b=>b.style.left=b.dataset.l+'%');
+  el.querySelectorAll('.arc').forEach(b=>b.style.strokeDashoffset=b.dataset.off);
+  el.querySelectorAll('[data-pie]').forEach(p=>{const to=+p.dataset.pie,col=p.dataset.col,t0=performance.now();
+    (function tick(t){const k=Math.min(1,(t-t0)/1200),v=to*(1-(1-k)**3);p.style.background=`conic-gradient(${col} 0 ${v}%,#2d333b ${v}% 100%)`;if(k<1)requestAnimationFrame(tick)})(t0)});
+  el.querySelectorAll('[data-count]').forEach(n=>{const to=+n.dataset.count,dec=+n.dataset.dec,t0=performance.now();
+    (function tick(t){const p=Math.min(1,(t-t0)/1300),e=1-(1-p)**3;n.textContent=(to*e).toFixed(dec);if(p<1)requestAnimationFrame(tick)})(t0)});
+}
+const io=new IntersectionObserver(es=>es.forEach(e=>{if(e.isIntersecting){const el=e.target;el.classList.add('shown');animate(el);io.unobserve(el);const h=el.nextElementSibling;if(h&&h.matches('h2.reveal'))setTimeout(()=>h.classList.add('shown'),120)}}),{threshold:.12});
+document.querySelectorAll('.reveal:not(h2)').forEach(el=>io.observe(el));
+onScroll();
+}
+</script>
+</body>
+</html>
