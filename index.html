@@ -105,13 +105,13 @@ animation:aur 40s ease-in-out infinite alternate}
 #toc a.on{opacity:1;filter:none;color:#0d1117;background:var(--y26);border-color:var(--y26);box-shadow:0 0 22px rgba(198,241,53,.45)}
 #toc a.on b{color:#0d1117}
 #toc a:focus-visible{outline:2px solid var(--y25);outline-offset:2px}
-#toc .in{display:flex;align-items:center;max-width:1220px;margin:0 auto}#toc nav{flex:1}
+#toc .in{display:flex;align-items:center;gap:12px;max-width:1220px;margin:0 auto}#toc nav{flex:1;padding-right:40px;-webkit-mask-image:linear-gradient(90deg,transparent 0,#000 16px,#000 calc(100% - 44px),transparent);mask-image:linear-gradient(90deg,transparent 0,#000 16px,#000 calc(100% - 44px),transparent)}#focusBtn{position:relative}#focusBtn::before{content:"";position:absolute;left:-13px;top:6px;bottom:6px;width:1px;background:var(--line)}
 #focusBtn{flex:none;margin-right:16px;height:38px;padding:0 14px;border-radius:999px;border:1px solid rgba(198,241,53,.5);background:rgba(198,241,53,.1);color:var(--y26);font:700 13px Pretendard,sans-serif;cursor:pointer}
 #focusBtn[aria-pressed=false]{color:var(--mute);border-color:var(--line);background:none}
-@media(max-width:600px){#focusBtn{font-size:12px;padding:0 10px;margin-right:10px}}
+@media(max-width:600px){#focusBtn{font-size:12px;padding:0 10px;margin-right:10px}#focusBtn .lg{display:none}}
 #bar{height:3px;background:linear-gradient(90deg,var(--y25),var(--y26));width:0;transition:width .15s linear}
 </style>
-<header id="toc"><div class="in"><nav id="tocNav"></nav><button id="focusBtn" aria-pressed="true">핵심 강조 켜짐</button></div><div id="bar"></div></header>
+<header id="toc"><div class="in"><nav id="tocNav"></nav><button id="focusBtn" aria-pressed="true">강조<span class="lg"> 켜짐</span></button></div><div id="bar"></div></header>
 
 <style>
 .hero{padding-top:64px;padding-bottom:30px}
@@ -808,7 +808,7 @@ $('fun').innerHTML=[['승인',37,'#58a6ff'],['회차별 평균 참석',30.2,'#3f
 
 /* 핵심 강조 토글 */
 document.body.classList.add('focus');
-$('focusBtn').addEventListener('click',e=>{const on=document.body.classList.toggle('focus');e.currentTarget.setAttribute('aria-pressed',on);e.currentTarget.textContent=on?'핵심 강조 켜짐':'핵심 강조 꺼짐'});
+$('focusBtn').addEventListener('click',e=>{const on=document.body.classList.toggle('focus');e.currentTarget.setAttribute('aria-pressed',on);e.currentTarget.innerHTML='강조<span class="lg"> '+(on?'켜짐':'꺼짐')+'</span>'});
 
 /* 툴팁 */
 const tip=$('tip');
